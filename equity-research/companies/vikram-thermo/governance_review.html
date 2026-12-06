@@ -1,0 +1,285 @@
+<title>Vikram Thermo Governance Review</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: single reading column, audit-memo style; findings carry a severity chip; tables scroll in place */
+:root{
+  --bg:#f6f7f5; --surface:#ffffff; --fg:#1d2420; --muted:#5d6862; --line:#d9dfdb;
+  --accent:#1f6b57; --red:#b3261e; --red-bg:#fbe9e7; --amber:#8a5a00; --amber-bg:#fdf1d8; --green:#2e6b2f; --green-bg:#e6f2e4;
+  --display:"IBM Plex Serif",Georgia,serif; --body:"IBM Plex Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#141917; --surface:#1c2320; --fg:#e4ebe7; --muted:#9aa8a1; --line:#2f3a35;
+  --accent:#6cc7ab; --red:#ff8a80; --red-bg:#3a1d1b; --amber:#f2c063; --amber-bg:#352a12; --green:#8fd18f; --green-bg:#1c2f1c; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#141917; --surface:#1c2320; --fg:#e4ebe7; --muted:#9aa8a1; --line:#2f3a35;
+  --accent:#6cc7ab; --red:#ff8a80; --red-bg:#3a1d1b; --amber:#f2c063; --amber-bg:#352a12; --green:#8fd18f; --green-bg:#1c2f1c; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:15.5px;line-height:1.6}
+.wrap{max-width:820px;margin:0 auto;padding-block:40px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:36px}
+header .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+h1{font-family:var(--display);font-size:2rem;line-height:1.2;margin:.3em 0 .4em;text-wrap:balance}
+h2{font-family:var(--display);font-size:1.35rem;margin:0 0 .6em;text-wrap:balance}
+h3{font-size:1.02rem;margin:0;font-weight:600}
+p{margin:0 0 .8em;max-width:68ch}
+.lede{color:var(--muted);max-width:68ch}
+.verdict{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:18px 20px}
+.verdict p:last-child{margin:0}
+.findings{display:flex;flex-direction:column;gap:14px}
+.f{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px 18px;display:flex;flex-direction:column;gap:8px}
+.f .top{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.chip{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;border-radius:3px;white-space:nowrap}
+.hi{color:var(--red);background:var(--red-bg)} .md{color:var(--amber);background:var(--amber-bg)} .ok{color:var(--green);background:var(--green-bg)}
+.f p{margin:0} .src{font-family:var(--mono);font-size:12px;color:var(--muted)}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{padding:8px 12px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+thead th{font-weight:600;color:var(--muted);font-size:12.5px}
+tbody tr:last-child td{border-bottom:0}
+td.em{color:var(--red);font-weight:600}
+ol.q,ul.plain{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:6px;max-width:70ch}
+.note{font-size:13px;color:var(--muted)}
+.timeline{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;font-size:14.5px}
+.timeline dt{font-family:var(--mono);font-size:13px;color:var(--muted);padding-top:2px}
+.timeline dd{margin:0}
+a{color:var(--accent)}
+</style>
+
+<div class="wrap">
+<header>
+  <div class="eyebrow">BSE 530477 · Demerger &amp; related parties · as of FY2025-26 annual report</div>
+  <h1>Vikram Thermo (India): demerger and related-party review</h1>
+  <p class="lede">Based on all 438 documents published on vikramthermo.com: scheme papers, valuation reports, NCLT orders, annual reports FY10 to FY26, 40+ quarterly shareholding patterns, financial results since 2016, board-meeting outcomes, AGM voting results 2017 to 2026, governance filings, annual returns and policies. Figures in ₹ crore unless stated. This is a reading of the company's own filings, not investment advice.</p>
+</header>
+
+<section class="verdict">
+  <h2>Bottom line</h2>
+  <p>The demerger itself did not take value from minority shareholders. Every Vikram Thermo holder got 1 Vikram Aroma share per 10 held, so the two holdings mirror each other. It also removed a loss-making unit, and the remaining pharma-excipient business is strong: FY26 revenue ₹134.1 Cr, EBITDA margin about 40%, PAT ₹38.5 Cr.</p>
+  <p>The concerns are about governance, not the business. Vikram Thermo is still financing the promoters' new company with a ₹5.16 Cr loan. The company's own related-party filings to BSE call it an "unsecured loan", yet its annual report says loans to related parties are nil. Pay to the promoter family has risen about 4x in three years. Public shareholders voted against the MD's pay rises in 2019 and 2022, and the promoters' votes carried them anyway. At the 2026 AGM, promoter-group members appear to have voted on a related-party resolution that SEBI rules bar them from voting on. None of this proves wrongdoing, but get answers to the questions at the end before you take a large position.</p>
+  <p>The full annual reports add one larger question. In FY25 the company paid ₹33.6 Cr in advances for plant and equipment, about a year's profit, and still holds ₹33.6 Cr in that line. The notes say this is the full value of the contracts, so the money is entirely prepaid. Two years on, the assets have not arrived, and no filing says who was paid or for what.</p>
+  <p>Outside those issues the record is clean. The auditor has never qualified the accounts, there are no defaults, no pledged promoter shares, almost no debt, and no penalties beyond one small BSE fine. The latest quarter (Sep 2026) is strong: revenue ₹44.4 Cr, up 28% on a year earlier, and PAT ₹13.6 Cr.</p>
+</section>
+
+<section>
+  <h2>The business, from the annual reports</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>₹ crore</th><th>FY22</th><th>FY23</th><th>FY24</th><th>FY25</th><th>FY26</th></tr></thead>
+    <tbody>
+      <tr><td>Revenue</td><td>92.6</td><td>111.5</td><td>126.4</td><td>126.2</td><td>134.1</td></tr>
+      <tr><td>Raw materials as % of revenue</td><td>62.9%</td><td>51.0%</td><td>49.1%</td><td>40.6%</td><td>32.3%</td></tr>
+      <tr><td>Operating margin (company's figure)</td><td>15.7%</td><td>23.5%</td><td>29.7%</td><td>37.0%</td><td>40.3%</td></tr>
+      <tr><td>Profit after tax (continuing)</td><td>8.7</td><td>16.9</td><td>25.4</td><td>33.8</td><td>38.5</td></tr>
+      <tr><td>Cash from operations</td><td>6.0</td><td>13.1</td><td>23.2</td><td>23.6</td><td>51.6</td></tr>
+      <tr><td>Exports</td><td>16.0</td><td>26.4</td><td>34.2</td><td>39.8</td><td>36.5</td></tr>
+      <tr><td>Trade receivables, net</td><td>23.6</td><td>33.4</td><td>39.3</td><td>44.2</td><td>46.0</td></tr>
+      <tr><td>R&amp;D spend (₹ lakh)</td><td>9.0</td><td>7.3</td><td>16.1</td><td>27.8</td><td>46.8</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">FY22–FY24 include the aroma unit; FY25–FY26 are continuing operations. Sources: annual reports' statements, notes, MD&amp;A segment tables and Section 134 annexures.</p>
+  <div class="findings">
+    <div class="f"><div class="top"><span class="chip ok">Fine</span><h3>Strengths</h3></div>
+      <ul class="plain">
+        <li>Return on equity 28% and return on capital 34% in FY26, with net cash of about ₹33 Cr: ₹20 Cr in liquid funds, ₹11.5 Cr in margin deposits and ₹4.8 Cr in cash, against ₹4.6 Cr of term debt.</li>
+        <li>Profits turn into cash. Over FY23–FY26, cash from operations was ₹112 Cr against ₹115 Cr of profit after tax.</li>
+        <li>A diversified customer base: no customer is 10% of revenue. The company says it has 1,000+ customers in 45+ countries, plus Excipact GMP certification and a US-DMF filing.</li>
+        <li>Growth is picking up again. The first half of FY27 was up 30%.</li>
+      </ul></div>
+
+    <div class="f"><div class="top"><span class="chip md">Watch</span><h3>The 40% margin rests largely on cheaper raw materials</h3></div>
+      <p>Raw materials fell from 63% of revenue in FY22 to 32% in FY26. Some of that is from dropping the low-margin aroma unit and moving to ready-to-use coatings. But in FY26 alone, purchases fell 13% while sales rose 6%. Management names petrochemical prices as its main risk. If raw materials go back to FY24 levels (49% of sales), the margin would be roughly 23%, not 40%. Value the company on a margin below the current peak.</p></div>
+
+    <div class="f"><div class="top"><span class="chip hi">Red flag</span><h3>₹33.6 Cr prepaid for plant that hasn't arrived, with no details</h3></div>
+      <p>"Advances for property, plant &amp; equipment" were ₹4.1 Cr in FY24. They rose to <strong>₹37.8 Cr</strong> in FY25 and were ₹33.6 Cr in FY26. To fund this, the company sold ₹16 Cr more in mutual funds than it bought in FY25, and its cash fell to ₹16 lakh. The capital-commitments note shows the advance equals the full contract value. So the company has already paid 100% of the contract value, for equipment it still hasn't received. Actual additions to fixed assets were only ₹6.8 Cr in FY25 and ₹15.0 Cr in FY26. No annual report, board outcome or stock-exchange filing names the supplier, the project or a completion date. The advances are unsecured, and they equal 21% of total assets.</p>
+      <p>There may be an innocent explanation: the chairman mentions a new R&amp;D centre and about 1.5 MW of solar. But prepaying a full year's profit to unnamed vendors for two years is the single largest item to explain before investing.</p>
+      <p class="src">AR 2024-25 and 2025-26: note 6, note 40 (commitments), cash-flow statement, note 3A</p></div>
+
+    <div class="f"><div class="top"><span class="chip md">Watch</span><h3>Customers take about 4 months to pay</h3></div>
+      <p>The company says its credit terms are 30–90 days. Gross receivables were ₹50.6 Cr in FY26, about 125 days of sales, up from about 93 days in FY22. Of that, ₹9.0 Cr (18%) is credit-impaired and overdue by 3 months or more. In FY26 the company booked a ₹2.1 Cr provision against it, which lifted the bad-debt allowance to ₹4.7 Cr. Debts overdue by more than 3 years total ₹1.6 Cr. For a company selling to pharma makers, collection this slow deserves a direct question.</p></div>
+
+    <div class="f"><div class="top"><span class="chip md">Watch</span><h3>R&amp;D: the chairman's message and the statutory disclosure disagree</h3></div>
+      <p>The FY26 chairman's message calls R&amp;D "our North Star" and describes "significant investments" in a new R&amp;D centre and equipment. But the R&amp;D disclosure the law requires in the same report gives R&amp;D capital spending as <strong>nil</strong> and total R&amp;D spend as ₹46.8 lakh, or 0.35% of revenue. Specialty excipient peers usually spend 1–3%. Either the centre is counted somewhere else, or the brochure is overstating it.</p></div>
+
+    <div class="f"><div class="top"><span class="chip md">Watch</span><h3>Small things in the accounts</h3></div>
+      <ul class="plain">
+        <li>The audit fee is ₹4 lakh, for a company with ₹134 Cr revenue and ₹52 Cr pre-tax profit. That buys a light audit. The only key audit matter raised is revenue cut-off.</li>
+        <li>The auditor's report for FY24, FY25 and FY26 says the company granted no loans or advances in the nature of loans. This sits awkwardly next to the "unsecured loan" to Vikram Aroma described below.</li>
+        <li>The FY25 cash-flow statement shows "Loan received back ₹1.00 Cr", yet FY24 showed no loans outstanding. Who was the borrower?</li>
+        <li>The demerger loss is ₹25.34 Cr in the P&amp;L but ₹25.06 Cr in the cash-flow add-back.</li>
+        <li>Exports fell 7% in FY26 while domestic sales rose 7%.</li>
+      </ul></div>
+  </div>
+</section>
+
+<section>
+  <h2>How the demerger worked</h2>
+  <dl class="timeline">
+    <dt>Mar 2021</dt><dd>Vikram Aroma Ltd incorporated as a shell, 70 shares held by 7 promoter family members.</dd>
+    <dt>17 Sep 2022</dt><dd>Board approves the scheme: Unit II (Diphenyl Oxide and aromatic chemicals) moves to Vikram Aroma. Appointed date 1 Jul 2022.</dd>
+    <dt>31 May 2023</dt><dd>BSE gives its observation letter (no adverse observations).</dd>
+    <dt>30 Oct 2023</dt><dd>NCLT-convened shareholder meeting: 63 members voted 2,04,28,140 shares, 100% in favour.</dd>
+    <dt>26 Apr 2024</dt><dd>NCLT sanctions the scheme. It becomes effective 4 May 2024.</dd>
+    <dt>6 Mar 2025</dt><dd>Vikram Aroma starts trading, after listing approval on 9 Dec 2024. 31,35,785 shares issued.</dd>
+  </dl>
+</section>
+
+<section>
+  <h2>Findings: demerger</h2>
+  <div class="findings">
+    <div class="f"><div class="top"><span class="chip md">Watch</span><h3>A third of the book assets went to a unit valued at a tenth</h3></div>
+      <p>The registered valuer put Unit I (pharma) at 90% of the company's value and Unit II (aroma) at 10%, weighting cost 60% and income 40%. Unit II's income-approach value was only ₹9.5 Cr against ₹348.5 Cr for pharma. But the tax cost-of-acquisition split, which follows book net worth, gives <strong>32.5% to Vikram Aroma and 67.5% to Vikram Thermo</strong>. About ₹25.9 Cr of book net assets moved into a business that earns almost nothing.</p>
+      <p>For a holder of both shares this nets out. It matters if you sell the Aroma shares or hold only Vikram Thermo: you no longer own those assets, and the promoters now control ₹25 Cr+ of assets in a separate small listed company.</p>
+      <p class="src">Valuation report (Pinakin Shah, 30 Jun 2022) · Cost-of-Acquisitions letter (10 Jun 2024)</p></div>
+
+    <div class="f"><div class="top"><span class="chip md">Watch</span><h3>₹25.34 Cr exceptional loss in FY25</h3></div>
+      <p>FY25 booked "loss on transfer of net assets on demerger" of ₹25.34 Cr, which cut reported PAT to ₹8.10 Cr (EPS ₹2.58) against continuing PAT of ₹33.76 Cr. This is the book value handed to Vikram Aroma and is non-cash. It is not tax-deductible, which is why FY25 tax looked high (₹10.4 Cr on ₹18.5 Cr PBT). Screener's FY25 profit and ROE figures are distorted by it. Use continuing figures.</p>
+      <p class="src">Annual Report 2024-25, discontinued operations note · Annual Report 2025-26, Directors' Report</p></div>
+
+    <div class="f"><div class="top"><span class="chip md">Watch</span><h3>The valuation assumed the aroma unit made money. It didn't.</h3></div>
+      <p>The valuer used maintainable EBITDA of ₹1.34 Cr for Unit II. In the accounts the discontinued unit lost ₹0.68 Cr in FY24 on ₹25.2 Cr revenue, and ₹0.32 Cr in the five weeks of FY25 before the transfer. The valuer's report also dates the appointed date as 13 Aug 2022, against 1 Jul 2022 in the scheme. These are small points, but they show the paperwork was not carefully reconciled.</p></div>
+
+    <div class="f"><div class="top"><span class="chip md">Watch</span><h3>Minority shareholders effectively did not vote</h3></div>
+      <p>Promoters held 2,05,63,635 shares, and 2,04,28,140 votes were cast, all in favour. Public participation was negligible. The NCLT order says "there are no outsider shareholders", which is wrong for a listed company with about 34% public holding. A majority-of-minority vote was not legally required here because the swap is pro-rata, so this is not a breach. It does mean the scheme was never tested by outside holders.</p>
+      <p class="src">Scrutinizer report (30 Oct 2023) · NCLT order (26 Apr 2024)</p></div>
+
+    <div class="f"><div class="top"><span class="chip ok">Fine</span><h3>Business quality after the split</h3></div>
+      <p>Continuing operations FY26: revenue ₹134.1 Cr (+6.2%), EBITDA excluding other income ₹54.0 Cr (40.3% margin, up from 35.4%), PAT ₹38.5 Cr (+14%), finance cost only ₹0.46 Cr. Getting rid of a sub-scale commodity chemical unit was a sensible move.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Findings: related parties</h2>
+  <div class="findings">
+    <div class="f"><div class="top"><span class="chip hi">Red flag</span><h3>An interest-bearing ₹5.16 Cr balance from Vikram Aroma, reported as no loan</h3></div>
+      <p>The related-party note shows Vikram Thermo earning <strong>interest from Vikram Aroma</strong>: ₹25.07 lakh in FY25 and ₹29.43 lakh in FY26. The balance outstanding is <strong>₹5.80 Cr at Mar-25 and ₹5.16 Cr at Mar-26</strong>. It arose from "payments received on their behalf" (₹10.19 Cr in FY24, before Aroma even had a business, and ₹8.18 Cr in FY25), offset by payments made for it. That is a promoter company being funded by the listed company.</p>
+      <p>Every other disclosure says this does not exist:</p>
+      <ul class="plain">
+        <li>The note "Loans &amp; advances to promoters, directors, KMP and related parties" shows <strong>Nil</strong> for both years.</li>
+        <li>The Section 186 loans annexure says N.A. It lists only HDFC mutual fund investments.</li>
+        <li>The corporate governance report says there are no loans to firms or companies in which directors are interested.</li>
+        <li>Form AOC-2 lists only the purchase and sale of goods with Vikram Aroma.</li>
+      </ul>
+      <p>The company's own half-yearly related-party filings to BSE describe the same balance differently each time:</p>
+      <ul class="plain">
+        <li><strong>Nov 2022:</strong> payments to Vikram Aroma and to Vikram Ingredients Pvt Ltd (another promoter company) are listed as <strong>"Loans · Unsecured · 3 years · for working capital requirement"</strong>.</li>
+        <li><strong>Nov 2023:</strong> the same balance (₹4.83 lakh then) is relabelled "Advances recoverable in cash or kind, for purchase of materials", although Vikram Aroma had no business yet.</li>
+        <li><strong>H2 FY25:</strong> the ₹25.07 lakh is reported as <strong>"Interest income on unsecured loan"</strong>.</li>
+      </ul>
+      <p>So the company itself calls this a loan. Yet the annual report's table of loans to related parties says nil, and the balance is not a separate line on the balance sheet. It is probably sitting inside trade receivables (₹41.66 Cr considered good). The amount is small (about 13% of FY26 PAT), but how it is handled is what matters here.</p>
+      <p class="src">AR 2025-26: related-party note 2, note 14 loans table, Section 186 annexure, CG report · Related-party disclosures with board outcomes 17 Nov 2022 and 4 Nov 2023 · Integrated Filing (Financial) 31-03-2025</p></div>
+
+    <div class="f"><div class="top"><span class="chip hi">Red flag</span><h3>KMP pay up about 4x in three years</h3></div>
+      <div class="tbl"><table>
+        <thead><tr><th>₹ lakh</th><th>FY20</th><th>FY22</th><th>FY23</th><th>FY24</th><th>FY25</th><th>FY26</th></tr></thead>
+        <tbody>
+          <tr><td>Total KMP remuneration</td><td>144</td><td>141</td><td>233</td><td>278</td><td>505</td><td class="em">595</td></tr>
+          <tr><td>MD Dhirajlal K. Patel</td><td>45.9</td><td>40.7</td><td>137.9</td><td>184.9</td><td>222.6</td><td class="em">264.8</td></tr>
+          <tr><td>Dinesh / Ankur Patel (each)</td><td>~30</td><td>~30</td><td>~30</td><td>~34</td><td>~127</td><td class="em">154.9</td></tr>
+          <tr><td>KMP pay as % of PAT (continuing)</td><td>–</td><td>–</td><td>–</td><td>–</td><td>15%</td><td>15.5%</td></tr>
+        </tbody>
+      </table></div>
+      <p>FY26 KMP pay of ₹5.95 Cr is about 10% of profit before tax plus managerial pay, close to the 11% ceiling in Section 197. Profit roughly doubled from FY22 to FY26, while promoter pay rose about 4x. Ankur and Dinesh Patel each went from about ₹30 lakh to ₹155 lakh in two years.</p>
+      <p>Most of the increase is commission. In FY25 the three executive directors earned ₹1.24 Cr in salary and <strong>₹3.20 Cr in commission</strong>: MD ₹1.40 Cr, and Ankur and Dinesh ₹0.90 Cr each. The commission was approved at the 2024 AGM. That was the same year reported PAT fell to ₹8.1 Cr because of the demerger write-off. Commission is a recent addition: in FY21 none was paid, and in FY23 it started with ₹0.70 Cr to the MD alone. Over the same period, the five independent directors who approved this pay were paid ₹5,000–30,000 each a year in sitting fees, ₹1 lakh in total in FY23.</p>
+      <p class="src">MGT-7 Annual Returns 2020-21, 2022-23, 2024-25 · AGM voting results 2024</p></div>
+
+    <div class="f"><div class="top"><span class="chip hi">Red flag</span><h3>Public shareholders voted against the MD's pay, and the promoters carried it</h3></div>
+      <div class="tbl"><table>
+        <thead><tr><th>AGM resolution</th><th>Public votes for</th><th>Public votes against</th><th>Result</th></tr></thead>
+        <tbody>
+          <tr><td>2019: remuneration of MD Dhirajlal Patel</td><td>28%</td><td class="em">72%</td><td>Passed on promoter votes</td></tr>
+          <tr><td>2022: MD pay from ₹3 lakh to ₹5 lakh a month</td><td>39%</td><td class="em">61%</td><td>Passed on promoter votes</td></tr>
+          <tr><td>2026: Vikalp Patel pay +47% (related-party deal)</td><td>98.5%</td><td>1.5%</td><td>Passed; see below</td></tr>
+        </tbody>
+      </table></div>
+      <p>Public turnout is tiny: 2–6% of public shares vote. Where outside holders did turn up, a majority voted against the MD's pay both times. In 2020, when the promoters abstained on the family's pay resolutions, only public votes counted. Since 2022 the promoter group has voted its own pay through.</p>
+      <p>The 2026 resolution on Vikalp Patel's salary was a related-party transaction under Section 188 and SEBI LODR Regulation 23. Regulation 23(4) says no related party may vote on such a resolution, whether or not it is party to the transaction, and the AGM notice itself said related parties would abstain. The scrutinizer's report shows the MD's immediate family abstained (73.9 lakh shares), but other promoter-group members <strong>voted 1.18 crore shares in favour</strong>. Those votes alone exceed all the public votes cast. This looks like a breach of Regulation 23(4). Ask the company secretary how it was treated.</p>
+      <p class="src">Voting results 2019, 2020, 2022 and 2026 (scrutinizer reports) · Notice of 32nd AGM</p></div>
+
+    <div class="f"><div class="top"><span class="chip md">Watch</span><h3>Family members on the payroll</h3></div>
+      <p>Relatives in employment are paid ₹60–95 lakh a year each: Vikalp (Head F&amp;D, MD's son), Harjivanbhai, Jaimin, Ambalal, Ghanshyambhai, Alpesh, and Gautam C. Patel from FY26. The 2026 AGM notice asks shareholders to raise Vikalp's salary from ₹1,99,650 to <strong>₹2,92,820 a month (+47%)</strong> from 1 Apr 2026. Taken alone each amount is modest. Added to KMP pay, roughly ₹10 Cr+ a year now goes to the family as salary, on top of dividends.</p></div>
+
+    <div class="f"><div class="top"><span class="chip md">Watch</span><h3>Weak independent oversight</h3></div>
+      <p>The three long-serving independent directors (Bharatbhai Shah, Thakarshibhai Patel, Ketan Chimanlal Patel) left on 14 Aug 2024. One of them had attended 0 of 2 audit committee meetings in FY25. The reconstituted audit committee, which approves every related-party item above, includes the MD himself. Check whether Ketan Chimanlal Patel was related to former promoter-director Chimanbhai K. Patel. Also check whether the new CFO from 26 May 2025, Switi G. Patel, is related to Gautam C. Patel, who joined the relatives' list in the same year. Neither link can be confirmed from the filings.</p></div>
+
+    <div class="f"><div class="top"><span class="chip md">Watch</span><h3>Sloppy disclosures</h3></div>
+      <ul class="plain">
+        <li>The FY25 management discussion still describes "plants at two locations for aromatic and pharma" after the demerger.</li>
+        <li>The website names a different CFO (Kalpesh Saini) from the one in the accounts.</li>
+        <li>Related-party XBRL for Q2 FY23 was filed late (noted in the CG report).</li>
+        <li>FY24: the stock statements given to HDFC Bank did not match the books.</li>
+        <li>The abridged prospectus reports NIL adjudication proceedings, the item SEBI specifically asked to be disclosed. Yet BSE had fined the company for late related-party XBRL (Q2 FY23), and the company's waiver request was still pending in FY26.</li>
+        <li>On 13 Feb 2023 the board told BSE it had "decided to defer demerger proposal for the time being". That was five months after it approved the scheme, and while the scheme was before BSE. The sentence is copied word for word from the Feb 2022 outcome. Either the exchange was told something untrue, or nobody proofread the filing.</li>
+        <li>The auditor's report on the June 2022 interim accounts, filed with the NCLT, refers to a "Basis for Qualified Opinion" section that does not exist. It also dates the balance sheet "November 30, 2019" and calls the company "the Group". It reads as an unedited template.</li>
+        <li>The demerger loss was first reported as ₹24.30 Cr (Q1 FY25), then restated to ₹25.34 Cr from Q2.</li>
+        <li>The company always reported a single segment ("Chemicals"), even though it ran two unrelated businesses. Investors could not see the aroma unit was losing money until the demerger accounts.</li>
+        <li>Late MCA filings (AOC-4, MR-1, MGT-14) and a 26-day delay in moving ₹2.83 lakh to IEPF in FY25.</li>
+      </ul></div>
+
+    <div class="f"><div class="top"><span class="chip md">Watch</span><h3>Other balance-sheet items to ask about</h3></div>
+      <p>Credit-impaired trade receivables are ₹8.98 Cr, with the loss allowance up from ₹2.55 Cr to ₹4.68 Cr in FY26. Who are these debtors, and are any of them related? Capital advances are large: ₹37.8 Cr in FY25 and ₹33.6 Cr in FY26, against capex commitments of ₹38.2 Cr. Who received them, and when does the capacity come on line? ₹11.5 Cr of new margin-money deposits appeared in FY26.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Everything else in the filings</h2>
+  <div class="findings">
+    <div class="f"><div class="top"><span class="chip ok">Fine</span><h3>Shareholding: rising promoter stake, no pledges</h3></div>
+      <div class="tbl"><table>
+        <thead><tr><th>Date</th><th>Promoter %</th><th>Public holders</th><th>Event</th></tr></thead>
+        <tbody>
+          <tr><td>Jun 2016</td><td>61.09</td><td>2,872</td><td></td></tr>
+          <tr><td>Jun 2019</td><td>65.40</td><td>2,839</td><td>Preferential issue of 6.89 lakh shares to promoters at ₹80</td></tr>
+          <tr><td>Jun 2022</td><td>65.58</td><td>11,821</td><td>4:1 bonus (62.7 lakh to 3.14 crore shares)</td></tr>
+          <tr><td>Sep 2023</td><td>65.94</td><td>11,061</td><td>Promoter market purchases</td></tr>
+          <tr><td>Jun 2024</td><td>65.94</td><td>14,512</td><td>Peak public holder count</td></tr>
+          <tr><td>Sep 2026</td><td>66.01</td><td>12,192</td><td>MD gifted 15 lakh shares to his two daughters-in-law</td></tr>
+        </tbody>
+      </table></div>
+      <p>No promoter shares have been pledged in any filing since 2016. Institutions own just 0.96% (three AIFs), there are no FPIs, and the largest outside holder has 2.27%. Free float is 34%, mostly retail, so liquidity is thin and few outside investors are watching closely.</p>
+      <p class="src">Shareholding patterns Jun 2016 to Sep 2026</p></div>
+
+    <div class="f"><div class="top"><span class="chip md">Watch</span><h3>Board: half family, half independent</h3></div>
+      <p>The board has six members. Three are family executives: MD Dhirajlal Patel, his son Ankur, and nephew Dr Dinesh Patel. Ankur is also a director of Vikram Aroma. Three are independent: Vipulkumar Patel (since 2019), and Dineshkumar Mistry (a former banker) and Aanal Safi, both since Aug 2024. That meets the legal minimum and no more. Ankur and Dinesh were reappointed in Aug 2026 for another five years. Chimanbhai Patel stepped down as chairman in 2022 and the MD took the role. The same small firm, A Shah &amp; Associates, is secretarial auditor (now for five years) and AGM scrutinizer, and a "Shah &amp; Associates" is internal auditor. Ask whether the two are connected.</p>
+      <p class="src">Integrated Governance 30-09-2026 · Board outcomes May 2022, Aug 2024, Aug 2026 · Board profiles</p></div>
+
+    <div class="f"><div class="top"><span class="chip ok">Fine</span><h3>Audit, legal and financial record</h3></div>
+      <ul class="plain">
+        <li>No qualified audit opinion in any annual report or results. J.T. Shah &amp; Co has been auditor since 2017 and was reappointed in 2022.</li>
+        <li>No penalties against the company or its directors in the annual returns. The only fine was BSE's for late related-party XBRL. Disputed GST is ₹0.26 Cr.</li>
+        <li>FY10 to FY18 annual reports show steady growth: revenue ₹20.5 Cr in FY10 and ₹47 Cr in FY14, no losses and no bank defaults. Directors' commission (up to 3.5% of profit) has been in the pay terms since 2012.</li>
+        <li>Debt is negligible: finance cost ₹0.46 Cr in FY26.</li>
+        <li>Latest quarter (Sep 2026): revenue ₹44.4 Cr, PAT ₹13.6 Cr. First half FY27 revenue was ₹82.2 Cr (+30%), and margins held around 40%.</li>
+      </ul>
+      <p class="src">Annual reports FY10–FY26 · MGT-7 FY22 and FY25 · Results for quarter ended 30-09-2026</p></div>
+
+    <div class="f"><div class="top"><span class="chip ok">Fine</span><h3>Policies, codes and routine filings</h3></div>
+      <p>The governance policies (related-party, nomination and remuneration, whistle-blower, risk, insider trading, board diversity) are standard templates, and the related-party policy uses the usual 10%-of-turnover materiality test. The trading-window notices, Reg 74(5) certificates, board-meeting intimations, IEPF lists and investor forms are routine and raised nothing. The 2025 MOA alteration is a standard objects clause tied to the scheme.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Questions for management (or the AGM)</h2>
+  <ol class="q">
+    <li>What is the ₹5.16 Cr owed by Vikram Aroma, which balance-sheet line holds it, what interest rate does it carry, and when will it be repaid? Why do the loan disclosures and the Section 186 annexure show nil?</li>
+    <li>Why did Vikram Thermo receive ₹10.19 Cr "on behalf of" Vikram Aroma in FY24, when Aroma had no operations?</li>
+    <li>Does Vikram Thermo still supply or buy from Vikram Aroma, share premises, staff or utilities with it, or guarantee its borrowings?</li>
+    <li>What is the basis for raising promoter KMP pay from ₹1.4 Cr (FY22) to ₹5.95 Cr (FY26)? Is any of it commission linked to profit?</li>
+    <li>Who sits on the audit and nomination committees now, and do any of the independent directors have family or business ties to the promoters?</li>
+    <li>Who are the debtors behind the ₹8.98 Cr of credit-impaired receivables?</li>
+    <li>Who received the ₹33.6 Cr of capital advances? Why was 100% of the contract value paid upfront? What is the project, and when will it be commissioned? Are any of the suppliers connected to the promoters?</li>
+    <li>Why are receivables at about 125 days when stated terms are 30–90 days, and who owes the ₹9 Cr that is credit-impaired?</li>
+    <li>What margin does management expect if raw-material prices return to FY24 levels?</li>
+    <li>The chairman describes a new R&amp;D centre, but the statutory disclosure shows nil R&amp;D capex and 0.35% of revenue in R&amp;D. Which is right?</li>
+    <li>Why did promoter-group members vote 1.18 crore shares on the 2026 related-party resolution for Vikalp Patel, given Regulation 23(4)? Without their votes, would it have passed?</li>
+    <li>Why did the 13 Feb 2023 board outcome tell BSE the demerger had been deferred, when the scheme was already approved and filed?</li>
+  </ol>
+</section>
+
+<section>
+  <h2>What to check next</h2>
+  <ul class="plain">
+    <li>Vikram Aroma's own FY25 and FY26 accounts on BSE (scrip listed March 2025). Look for a payable to Vikram Thermo of the same amount, its other borrowings, and whether it is still losing money.</li>
+    <li>BSE's announcements page, for anything the company did not mirror on its own website. Look especially for the FY26 half-yearly related-party filings: the site's FY26 governance PDFs do not mention Vikram Aroma at all.</li>
+  </ul>
+  <p class="note">Figures come from text extracted from the company's PDFs, some of them OCR'd. Check any number you rely on against the original filing on BSE.</p>
+</section>
+</div>

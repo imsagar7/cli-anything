@@ -1,0 +1,438 @@
+318|712867|0.-NOTICE-CONVENING-THE-MEETING-OF-THE-EQUITY-SHAREHOLDERS-PURSUANT-TO-THE-ORDER-OF-NCLT-under100mb.pdf.txt
+318|692463|0.-NOTICE-CONVENING-THE-MEETING-OF-THE-UNSECURED-CREDITORSPURSUANT-TO-THE-ORDER-OF-NCLT-under100mb.pdf.txt
+18|22660|1.-NCLT-Order_20092023_compressed.pdf.txt
+2|3677|10.-Statutory-Auditors-certificate-on-Accounting-Treatment-dated-16th-September2022.pdf.txt
+1|978|11.-Report-on-complaint-14th-March-2023.pdf.txt
+3|10726|12.-No-adverse-observation-objection-letter-issued-by-BSE-dated-31st-MAY2023.pdf.txt
+2|2744|13.-Summary-of-valuation-report.pdf.txt
+1|718|14.-Form_GNL-1-VTL.pdf.txt
+6|11222|15.-Certificate-issued-by-J.T.SHAH-CO-Chartered-Accountants.....pdf.txt
+22|49954|17.-Draft-Scheme.pdf.txt
+5|12023|19.-Report-adopted-by-Vikram-Thermo.pdf.txt
+16|56642|3.-Vikram_Thermo-altered-MOA.pdf.txt
+3|6959|3.Scrutinizer-report-SH.pdf.txt
+3|15235|30-06-2020.pdf.txt
+3|25408|30-06-2021.pdf.txt
+3|18611|30-06-2022.pdf.txt
+3|22683|30-06-2023.pdf.txt
+3|25734|30-06-2024.pdf.txt
+3|28309|30-06-2025.pdf.txt
+3|40723|30-09-2020.pdf.txt
+3|12008|30-09-2021.pdf.txt
+3|28003|30-09-2022.pdf.txt
+3|31670|30-09-2023.pdf.txt
+3|17702|30-09-2024.pdf.txt
+3|33133|30-09-2025.pdf.txt
+4|8218|31-03-2019.pdf.txt
+4|8618|31-03-2020.pdf.txt
+4|8203|31-03-2021.pdf.txt
+3|38069|31-03-2021_2.pdf.txt
+5|9081|31-03-2022.pdf.txt
+3|34882|31-03-2022_2.pdf.txt
+10|19258|31-03-2023.pdf.txt
+3|21240|31-03-2023_2.pdf.txt
+10|14784|31-03-2024.pdf.txt
+3|25487|31-03-2024_2.pdf.txt
+8|12961|31-03-2025.pdf.txt
+3|19140|31-03-2025_2.pdf.txt
+8|13206|31-03-2026.pdf.txt
+3|34583|31-03-2026_2.pdf.txt
+3|11290|31-12-2018.pdf.txt
+3|14405|31-12-2019.pdf.txt
+3|28933|31-12-2020.pdf.txt
+3|19131|31-12-2021.pdf.txt
+3|28354|31-12-2022.pdf.txt
+3|20479|31-12-2023.pdf.txt
+3|18499|31-12-2024.pdf.txt
+3|27284|31-12-2025.pdf.txt
+124|373213|4.-Annual-Report-for-the-financial-years-ended-31st-March-2023.pdf.txt
+3|7006|5.Scrutinizer-report-SC.pdf.txt
+27|43965|6.-Valuation-report-dated-12th-September2022-submitted-by-Mr.Pinakin-ShahRegistered-Valuer.pdf.txt
+12|25490|7.-Fairness-Opinion-dated-12th-September2022-issued-by-Kunverji-Finstock-Private-Limited-.pdf.txt
+4|11177|8.-Audit-Committee-Report-dated-12th-September2022.pdf.txt
+3|8871|9.-resolutions-dated-17th-September2022-passed-by-the-Board-of-Directors.pdf.txt
+3|5847|AGM OUTCOME 2021.pdf.txt
+3|7950|AUDITED-FINANCIAL-RESULTS-FOR-THE-QUARTER-AND-YEAR-ENDED-ON-31-03-2018.pdf.txt
+3|7748|AUDITED-FINANCIAL-RESULTS-FOR-THE-QUARTER-AND-YEAR-ENDED-ON-31-03-2019.pdf.txt
+5|11637|AUDITED-FINANCIAL-RESULTS-FOR-THE-QUARTER-AND-YEAR-ENDED-ON-31-03-2020.pdf.txt
+5|11744|AUDITED-FINANCIAL-RESULTS-FOR-THE-QUARTER-AND-YEAR-ENDED-ON-31-03-2021.pdf.txt
+3|9264|AUDITED-FINANCIAL-RESULTS-FOR-THE-QUARTER-AND-YEAR-ENDED-ON-31-03-2022.pdf.txt
+4|9961|AUDITED-FINANCIAL-RESULTS-FOR-THE-QUARTER-AND-YEAR-ENDED-ON-31-03-2023.pdf.txt
+4|10700|AUDITED-FINANCIAL-RESULTS-FOR-THE-QUARTER-AND-YEAR-ENDED-ON-31-03-2024.pdf.txt
+5|12876|AUDITED-FINANCIAL-RESULTS-FOR-THE-QUARTER-AND-YEAR-ENDED-ON-31-03-2025.pdf.txt
+5|13057|AUDITED-FINANCIAL-RESULTS-FOR-THE-QUARTER-AND-YEAR-ENDED-ON-31-03-2026.pdf.txt
+1|3471|AUDITED-FINANCIAL-RESULTS-FOR-THE-QUARTER-ENDED-ON-30-06-2022.pdf.txt
+27|84498|Annual Report 2009-10.pdf.txt
+32|71140|Annual Report 2010-11.pdf.txt
+36|78901|Annual Report 2011-12.pdf.txt
+36|70926|Annual Report 2012-13.pdf.txt
+39|88155|Annual Report 2013-14.pdf.txt
+56|152082|Annual Report 2014-15.pdf.txt
+72|201762|Annual Report 2015-16.pdf.txt
+72|193908|Annual Report 2016-17.pdf.txt
+108|279372|Annual Report 2017-18.pdf.txt
+108|332007|Annual Report 2018-19.pdf.txt
+112|342620|Annual Report 2019-20.pdf.txt
+108|325796|Annual Report 2020-21.pdf.txt
+113|336266|Annual Report 2021-22.pdf.txt
+125|374691|Annual Report 2022-23.pdf.txt
+119|358143|Annual Report 2023-24.pdf.txt
+120|343832|Annual Report 2024-25.pdf.txt
+2|6108|Audited-financial-results-for-the-Quarter-and-Year-Ended-on-31-03-2017.pdf.txt
+4|4462|Board Diversity Policy.pdf.txt
+3|4459|Brief profile of Board of Directors .pdf.txt
+1|1712|CLOSURE OF TRADING WINDOW_Dec-19.pdf.txt
+1|1504|CLOSURE OF TRADING WINDOW_Dec-20.pdf.txt
+1|1556|CLOSURE OF TRADING WINDOW_Dec-21.pdf.txt
+1|1784|CLOSURE OF TRADING WINDOW_Dec-22.pdf.txt
+1|1566|CLOSURE OF TRADING WINDOW_Dec-23.pdf.txt
+1|1572|CLOSURE OF TRADING WINDOW_Dec-24.pdf.txt
+1|1563|CLOSURE OF TRADING WINDOW_Dec-25.pdf.txt
+1|1046|CLOSURE OF TRADING WINDOW_June-19.pdf.txt
+1|1649|CLOSURE OF TRADING WINDOW_June-20.pdf.txt
+1|1577|CLOSURE OF TRADING WINDOW_June-21.pdf.txt
+1|1654|CLOSURE OF TRADING WINDOW_June-22.pdf.txt
+1|1560|CLOSURE OF TRADING WINDOW_June-23.pdf.txt
+1|1543|CLOSURE OF TRADING WINDOW_June-24.pdf.txt
+1|1557|CLOSURE OF TRADING WINDOW_June-25.pdf.txt
+1|1761|CLOSURE OF TRADING WINDOW_June-26.pdf.txt
+1|1379|CLOSURE OF TRADING WINDOW_Mar-20.pdf.txt
+1|1606|CLOSURE OF TRADING WINDOW_Mar-21.pdf.txt
+1|1584|CLOSURE OF TRADING WINDOW_Mar-22.pdf.txt
+1|1804|CLOSURE OF TRADING WINDOW_Mar-23.pdf.txt
+1|1553|CLOSURE OF TRADING WINDOW_Mar-24.pdf.txt
+1|1559|CLOSURE OF TRADING WINDOW_Mar-25.pdf.txt
+1|1770|CLOSURE OF TRADING WINDOW_Mar-26.pdf.txt
+1|1582|CLOSURE OF TRADING WINDOW_Sep-19.pdf.txt
+1|1670|CLOSURE OF TRADING WINDOW_Sep-20.pdf.txt
+1|1605|CLOSURE OF TRADING WINDOW_Sep-21.pdf.txt
+1|2089|CLOSURE OF TRADING WINDOW_Sep-22.pdf.txt
+1|1556|CLOSURE OF TRADING WINDOW_Sep-23.pdf.txt
+1|1558|CLOSURE OF TRADING WINDOW_Sep-24.pdf.txt
+1|1561|CLOSURE OF TRADING WINDOW_Sep-25.pdf.txt
+1|1768|CLOSURE OF TRADING WINDOW_Sep-26.pdf.txt
+3|3660|CODE-OF-CONDUCT-OF-DIRECTORS.pdf.txt
+3|3660|CODE-OF-CONDUCT-OF-DIRECTORS_2.pdf.txt
+1|2214|CODE-OF-CONDUCT.pdf.txt
+1|2214|CODE-OF-CONDUCT_2.pdf.txt
+13|11067|CORPORATE-GOVERNANCE-REPORT-30-06-17.pdf.txt
+18|11006|CORPORATE-GOVERNANCE-REPORT-30-06-2020.pdf.txt
+17|12080|CORPORATE-GOVERNANCE-REPORT-30-06-2021.pdf.txt
+18|14094|CORPORATE-GOVERNANCE-REPORT-30-06-2022.pdf.txt
+11|6132|CORPORATE-GOVERNANCE-REPORT-30-09-17.pdf.txt
+12|9530|CORPORATE-GOVERNANCE-REPORT-30-09-2016.pdf.txt
+19|12354|CORPORATE-GOVERNANCE-REPORT-30-09-2020.pdf.txt
+20|13686|CORPORATE-GOVERNANCE-REPORT-30-09-2022.pdf.txt
+18|12285|CORPORATE-GOVERNANCE-REPORT-30-6-18.pdf.txt
+19|14249|CORPORATE-GOVERNANCE-REPORT-30-6-19-2.pdf.txt
+21|10103|CORPORATE-GOVERNANCE-REPORT-30-9-18.pdf.txt
+21|13240|CORPORATE-GOVERNANCE-REPORT-30-9-19.pdf.txt
+16|12091|CORPORATE-GOVERNANCE-REPORT-31-03-17.pdf.txt
+27|17954|CORPORATE-GOVERNANCE-REPORT-31-03-2020.pdf.txt
+26|20796|CORPORATE-GOVERNANCE-REPORT-31-03-2021.pdf.txt
+28|20820|CORPORATE-GOVERNANCE-REPORT-31-03-2022.pdf.txt
+10|5252|CORPORATE-GOVERNANCE-REPORT-31-12-16.pdf.txt
+10|5714|CORPORATE-GOVERNANCE-REPORT-31-12-17.pdf.txt
+17|6961|CORPORATE-GOVERNANCE-REPORT-31-12-18.pdf.txt
+18|11726|CORPORATE-GOVERNANCE-REPORT-31-12-19.pdf.txt
+17|10928|CORPORATE-GOVERNANCE-REPORT-31-12-2020.pdf.txt
+17|13141|CORPORATE-GOVERNANCE-REPORT-31-12-2021.pdf.txt
+18|13329|CORPORATE-GOVERNANCE-REPORT-31-12-2022-1.pdf.txt
+25|13980|CORPORATE-GOVERNANCE-REPORT-31-3-18.pdf.txt
+26|15264|CORPORATE-GOVERNANCE-REPORT-31-3-19.pdf.txt
+2|2550|CORPORATE-SOCIAL-RESPONSIBILITY POLICY.pdf.txt
+2|2550|CORPORATE-SOCIAL-RESPONSIBILITY-POLICY.pdf.txt
+6|12016|Code Of Practices And Procedures For Fair Disclosure Of Unpublished Price Sensitive.pdf.txt
+36|69406|Code of Conduct under Insider Trading.pdf.txt
+36|69406|Code-of-Conduct-under-Insider-Trading.pdf.txt
+2|3152|Compliances-Certificate under Reg. 74 (5)-Dec-19.pdf.txt
+2|3176|Compliances-Certificate under Reg. 74 (5)-Dec-20.pdf.txt
+2|3128|Compliances-Certificate under Reg. 74 (5)-Dec-21.pdf.txt
+2|3761|Compliances-Certificate under Reg. 74 (5)-Dec-22.pdf.txt
+2|3293|Compliances-Certificate under Reg. 74 (5)-Dec-23.pdf.txt
+2|3264|Compliances-Certificate under Reg. 74 (5)-Dec-24.pdf.txt
+2|3254|Compliances-Certificate under Reg. 74 (5)-Dec-25.pdf.txt
+2|3459|Compliances-Certificate under Reg. 74 (5)-June-19.pdf.txt
+2|3467|Compliances-Certificate under Reg. 74 (5)-June-20.pdf.txt
+2|3148|Compliances-Certificate under Reg. 74 (5)-June-21.pdf.txt
+2|3528|Compliances-Certificate under Reg. 74 (5)-June-22.pdf.txt
+2|3539|Compliances-Certificate under Reg. 74 (5)-June-23.pdf.txt
+2|3549|Compliances-Certificate under Reg. 74 (5)-June-24.pdf.txt
+2|3226|Compliances-Certificate under Reg. 74 (5)-June-25.pdf.txt
+2|3297|Compliances-Certificate under Reg. 74 (5)-June-26.pdf.txt
+2|3348|Compliances-Certificate under Reg. 74 (5)-Mar-20.pdf.txt
+2|3100|Compliances-Certificate under Reg. 74 (5)-Mar-21.pdf.txt
+2|3073|Compliances-Certificate under Reg. 74 (5)-Mar-22.pdf.txt
+2|3507|Compliances-Certificate under Reg. 74 (5)-Mar-23.pdf.txt
+2|3663|Compliances-Certificate under Reg. 74 (5)-Mar-24.pdf.txt
+2|3232|Compliances-Certificate under Reg. 74 (5)-Mar-25.pdf.txt
+2|3332|Compliances-Certificate under Reg. 74 (5)-Mar-26.pdf.txt
+2|3475|Compliances-Certificate under Reg. 74 (5)-Sep-19.pdf.txt
+2|3151|Compliances-Certificate under Reg. 74 (5)-Sep-20.pdf.txt
+2|3089|Compliances-Certificate under Reg. 74 (5)-Sep-21.pdf.txt
+2|4090|Compliances-Certificate under Reg. 74 (5)-Sep-22.pdf.txt
+2|3292|Compliances-Certificate under Reg. 74 (5)-Sep-23.pdf.txt
+2|3619|Compliances-Certificate under Reg. 74 (5)-Sep-24.pdf.txt
+2|3662|Compliances-Certificate under Reg. 74 (5)-Sep-25.pdf.txt
+2|3368|Compliances-Certificate under Reg. 74 (5)-Sep-26.pdf.txt
+1|1574|Composition of various committees of Board of Directors.pdf.txt
+29|21647|Corporate Governance Report 31.03.2023 .pdf.txt
+21|17993|Corporate Governance report_30.09.2021.pdf.txt
+18|10192|Corporate-Governance-30-06-24.pdf.txt
+21|15094|Corporate-Governance-30-09-24.pdf.txt
+18|12937|Corporate-Governance-30.06.2023.pdf.txt
+22|16198|Corporate-Governance-30.09.2023.pdf.txt
+18|12267|Corporate-Governance-31-12-2024.pdf.txt
+29|20409|Corporate-Governance-31.03.2024.pdf.txt
+18|11507|Corporate-Governance-31.12.2023.pdf.txt
+14|10975|Corporate-Governance-Report-30-06-2016.pdf.txt
+3|5592|Cost-of-Acquisitions.pdf.txt
+1|2755|EXTRACT OF STATEMENT OF UNAUDITED FINANCIAL RESULTS 31-12-25.pdf.txt
+1|2081|EXTRACT-FROM-THE-STANDALONE-AUDITED-FINANCIAL-RESULTS-31-03-2017.pdf.txt
+1|2476|EXTRACT-FROM-THE-STANDALONE-AUDITED-FINANCIAL-RESULTS-FOR-QUARTER-ENDED-ON-30-06-2022.pdf.txt
+1|2319|EXTRACT-FROM-THE-STANDALONE-AUDITED-FINANCIAL-RESULTS-FOR-T.pdf.txt
+1|2351|EXTRACT-FROM-THE-STANDALONE-AUDITED-FINANCIAL-RESULTS-FOR-TH.pdf.txt
+1|3830|EXTRACT-FROM-THE-STANDALONE-AUDITED-FINANCIAL-RESULTS-FOR-THE-QUARTER-AND-YE.pdf.txt
+1|2244|EXTRACT-FROM-THE-STANDALONE-AUDITED-FINANCIAL-RESULTS-FOR-THE-QUARTER-ENDED-ON-31-03-2021.pdf.txt
+1|2218|EXTRACT-FROM-THE-STANDALONE-AUDITED-FINANCIAL-RESULTS-FOR-THE-QUARTER-ENDED-ON-31-03-2022.pdf.txt
+1|2562|EXTRACT-FROM-THE-STANDALONE-AUDITED-FINANCIAL-RESULTS-FOR-THE-QUARTER-ENDED-ON-31.03.2023.pdf.txt
+1|2382|EXTRACT-FROM-THE-STANDALONE-AUDITED-FINANCIAL-RESULTS-FOR-THE-QUARTER-ENDED-ON-31.03.2024.pdf.txt
+1|2570|EXTRACT-FROM-THE-STANDALONE-AUDITED-FINANCIAL-RESULTS-FOR-THE-QUARTER-ENDED-ON-31.03.2025.pdf.txt
+1|2613|EXTRACT-FROM-THE-STANDALONE-AUDITED-FINANCIAL-RESULTS-FOR-THE-QUARTER-ENDED-ON-31.03.2026.pdf.txt
+1|2113|EXTRACT-FROM-THE-STANDALONE-UNAUDITED-FINANCIAL-RESULTS-FOR-THE-QUARTER-ENDED-ON-30.06.2023.pdf.txt
+1|2709|EXTRACT-FROM-THE-STANDALONE-UNAUDITED-FINANCIAL-RESULTS-FOR-THE-QUARTER-ENDED-ON-30.06.2025.pdf.txt
+1|2318|EXTRACT-FROM-THE-STANDALONE-UNAUDITED-FINANCIAL-RESULTS-FOR-THE-QUARTER-ENDED-ON-30.06.2026.pdf.txt
+1|2553|EXTRACT-FROM-THE-STANDALONE-UNAUDITED-FINANCIAL-RESULTS-FOR-THE-QUARTER-ENDED-ON-30.09.2026.pdf.txt
+1|2144|EXTRACT-OF-STATEMENT-OF-UNAUDITED-FINANCIAL-RESULTS-30-09-2016.pdf.txt
+1|2543|EXTRACT-OF-STATEMENT-OF-UNAUDITED-FINANCIAL-RESULTS-30-09-24.pdf.txt
+1|2512|EXTRACT-OF-STATEMENT-OF-UNAUDITED-FINANCIAL-RESULTS-30-09-25.pdf.txt
+1|2036|EXTRACT-OF-STATEMENT-OF-UNAUDITED-FINANCIAL-RESULTS-30-6-16.pdf.txt
+1|2076|EXTRACT-OF-STATEMENT-OF-UNAUDITED-FINANCIAL-RESULTS-30-6-17.pdf.txt
+1|2108|EXTRACT-OF-STATEMENT-OF-UNAUDITED-FINANCIAL-RESULTS-30-6-18.pdf.txt
+1|2281|EXTRACT-OF-STATEMENT-OF-UNAUDITED-FINANCIAL-RESULTS-30-6-19.pdf.txt
+1|2261|EXTRACT-OF-STATEMENT-OF-UNAUDITED-FINANCIAL-RESULTS-30-6-20.pdf.txt
+1|2196|EXTRACT-OF-STATEMENT-OF-UNAUDITED-FINANCIAL-RESULTS-30-6-21.pdf.txt
+1|3448|EXTRACT-OF-STATEMENT-OF-UNAUDITED-FINANCIAL-RESULTS-30-9-17.pdf.txt
+1|2238|EXTRACT-OF-STATEMENT-OF-UNAUDITED-FINANCIAL-RESULTS-30-9-18.pdf.txt
+1|2255|EXTRACT-OF-STATEMENT-OF-UNAUDITED-FINANCIAL-RESULTS-30-9-19.pdf.txt
+1|2269|EXTRACT-OF-STATEMENT-OF-UNAUDITED-FINANCIAL-RESULTS-30-9-20.pdf.txt
+1|2282|EXTRACT-OF-STATEMENT-OF-UNAUDITED-FINANCIAL-RESULTS-30-9-21.pdf.txt
+1|2444|EXTRACT-OF-STATEMENT-OF-UNAUDITED-FINANCIAL-RESULTS-30-9-22.pdf.txt
+1|2309|EXTRACT-OF-STATEMENT-OF-UNAUDITED-FINANCIAL-RESULTS-30-9-23.pdf.txt
+1|2262|EXTRACT-OF-STATEMENT-OF-UNAUDITED-FINANCIAL-RESULTS-31-12-17.pdf.txt
+1|2420|EXTRACT-OF-STATEMENT-OF-UNAUDITED-FINANCIAL-RESULTS-31-12-18.pdf.txt
+1|2345|EXTRACT-OF-STATEMENT-OF-UNAUDITED-FINANCIAL-RESULTS-31-12-19.pdf.txt
+1|2289|EXTRACT-OF-STATEMENT-OF-UNAUDITED-FINANCIAL-RESULTS-31-12-20.pdf.txt
+1|2126|EXTRACT-OF-STATEMENT-OF-UNAUDITED-FINANCIAL-RESULTS-31-12-2016.pdf.txt
+1|2318|EXTRACT-OF-STATEMENT-OF-UNAUDITED-FINANCIAL-RESULTS-31-12-21.pdf.txt
+1|2468|EXTRACT-OF-STATEMENT-OF-UNAUDITED-FINANCIAL-RESULTS-31-12-22.pdf.txt
+1|2463|EXTRACT-OF-STATEMENT-OF-UNAUDITED-FINANCIAL-RESULTS-31-12-24.pdf.txt
+1|2367|Extract-From-The-Standalone-Unaudited-Financial-Results-For-31st-December-2023.pdf.txt
+1|2514|Extract-From-The-Standalone-Unaudited-Financial-Results-For-The-Quarter-Ended-On-30-6-24.pdf.txt
+2|1900|Familiarization-Program-for-Independent-Directors.pdf.txt
+2|1398|Form No. SH-14_p.pdf.txt
+4|8947|Form-ISR-1-1_p.pdf.txt
+1|1060|Form-ISR-2_p.pdf.txt
+1|1900|Form-ISR-3_p.pdf.txt
+2|1293|Form-No.-SH-13_p-3.pdf.txt
+15|34717|Integrated Filing (Financial) for 31-03-2025.pdf.txt
+7|13633|Integrated Filing (Financial) for 31-12-2024.pdf.txt
+14|11562|Integrated Governance-30-06-2025.pdf.txt
+19|14194|Integrated Governance-30-06-2026.pdf.txt
+21|16879|Integrated Governance-30-09-2025.pdf.txt
+21|16119|Integrated Governance-30-09-2026.pdf.txt
+20|22354|Integrated Governance-31-03-2025.pdf.txt
+24|23183|Integrated Governance-31-03-2026.pdf.txt
+19|14948|Integrated Governance.-31-12-2025.pdf.txt
+1|1916|Intimation of Board meeting_Dec_2019.pdf.txt
+1|1877|Intimation of Board meeting_Dec_2020.pdf.txt
+1|2125|Intimation of Board meeting_Dec_2021.pdf.txt
+1|1720|Intimation of Board meeting_Dec_2022.pdf.txt
+1|1812|Intimation of Board meeting_Dec_2023.pdf.txt
+1|2019|Intimation of Board meeting_Dec_2024.pdf.txt
+1|1819|Intimation of Board meeting_Dec_2025.pdf.txt
+1|1849|Intimation of Board meeting_June_2019.pdf.txt
+1|1862|Intimation of Board meeting_June_2020.pdf.txt
+1|1840|Intimation of Board meeting_June_2021.pdf.txt
+2|2929|Intimation of Board meeting_June_2022.pdf.txt
+2|2408|Intimation of Board meeting_June_2023.pdf.txt
+2|2704|Intimation of Board meeting_June_2024.pdf.txt
+2|2115|Intimation of Board meeting_June_2025.pdf.txt
+1|2328|Intimation of Board meeting_June_2026.pdf.txt
+1|1931|Intimation of Board meeting_Mar_2020.pdf.txt
+1|1937|Intimation of Board meeting_Mar_2021.pdf.txt
+1|1863|Intimation of Board meeting_Mar_2022.pdf.txt
+1|1807|Intimation of Board meeting_Mar_2023.pdf.txt
+1|1817|Intimation of Board meeting_Mar_2024.pdf.txt
+1|1805|Intimation of Board meeting_March_2025.pdf.txt
+1|1994|Intimation of Board meeting_March_2026.pdf.txt
+1|1899|Intimation of Board meeting_Sep_2019.pdf.txt
+1|2029|Intimation of Board meeting_Sep_2020.pdf.txt
+1|1904|Intimation of Board meeting_Sep_2021.pdf.txt
+1|2121|Intimation of Board meeting_Sep_2022.pdf.txt
+1|1811|Intimation of Board meeting_Sep_2023.pdf.txt
+1|1825|Intimation of Board meeting_Sep_2024.pdf.txt
+1|1805|Intimation of Board meeting_Sep_2025.pdf.txt
+1|2013|Intimation of Board meeting_Sep_2026.pdf.txt
+3|2699|LIST-OF-SHARES-TRANSFERRED-TO-IEPF.pdf.txt
+1|6659|List-of-Shareholder-whose-shares-and-Dividend-to-be-transferred-to-IEPF-2018-19.pdf.txt
+73|225801|MGT-7-ANNUAL-RETURN-2020-21.pdf.txt
+15|20389|MGT-7-ANNUAL-RETURN-2021-22.pdf.txt
+166|748337|MGT-7-ANNUAL-RETURN-2022-23.pdf.txt
+20|26017|MGT-7-ANNUAL-RETURN-2024-25.pdf.txt
+3|4249|Material Subsidiary Policy.pdf.txt
+178|412998|NCLT-APPLICATION_compressed.pdf.txt
+3|6993|NEW-Scrutinizer-report-USC.pdf.txt
+318|692354|NOTICE-CONVENING-THE-MEETING-OF-THE-SECURED-CREDITORSPURSUANT-TO-THE-ORDER-OF-NCLT-under100mb.pdf.txt
+6|10952|Nomination and remuneration Policy.pdf.txt
+3|41083|Notice - 26TH AGM.pdf.txt
+3|35975|Notice - 27TH AGM.pdf.txt
+3|25628|Notice - 28TH AGM.pdf.txt
+3|37979|Notice - 29TH AGM.pdf.txt
+3|46488|Notice - 30TH AGM.pdf.txt
+3|36366|Notice - 31ST AGM.pdf.txt
+2|6272|OUTCOME OF AGM 2022.pdf.txt
+2|5504|Outcome Of AGM 2024.pdf.txt
+2|5872|Outcome Of AGM 2025.pdf.txt
+3|6010|Outcome of AGM - 2026.pdf.txt
+2|2602|Outcome of AGM 2019.pdf.txt
+3|7148|Outcome of AGM 2020.pdf.txt
+2|6095|Outcome of AGM 2023.pdf.txt
+2|2345|Outcome of AGM.PDF.txt
+4|11872|Outcome of Board Meeting-Dec-19.pdf.txt
+5|12530|Outcome of Board Meeting-Dec-20.pdf.txt
+5|11756|Outcome of Board Meeting-Dec-21.pdf.txt
+5|11500|Outcome of Board Meeting-Dec-22.pdf.txt
+6|12668|Outcome of Board Meeting-Dec-23.pdf.txt
+6|12437|Outcome of Board Meeting-Dec-24.pdf.txt
+1|1365|Outcome of Board Meeting-Dec-25.pdf.txt
+6|13163|Outcome of Board Meeting-June-19.pdf.txt
+7|13345|Outcome of Board Meeting-June-20.pdf.txt
+7|13675|Outcome of Board Meeting-June-21.pdf.txt
+8|18506|Outcome of Board Meeting-June-22.pdf.txt
+6|13218|Outcome of Board Meeting-June-23.pdf.txt
+15|29992|Outcome of Board Meeting-June-24.pdf.txt
+1|1812|Outcome of Board Meeting-June-25.pdf.txt
+2|3836|Outcome of Board Meeting-June-26.pdf.txt
+13|27091|Outcome of Board Meeting-Mar-20.pdf.txt
+13|26992|Outcome of Board Meeting-Mar-21.pdf.txt
+12|26157|Outcome of Board Meeting-Mar-22.pdf.txt
+15|36050|Outcome of Board Meeting-Mar-23.pdf.txt
+14|33966|Outcome of Board Meeting-Mar-24.pdf.txt
+4|5030|Outcome of Board Meeting-Mar-26.pdf.txt
+7|16220|Outcome of Board Meeting-Sep-19.pdf.txt
+8|17251|Outcome of Board Meeting-Sep-20.pdf.txt
+7|16366|Outcome of Board Meeting-Sep-21.pdf.txt
+7|17547|Outcome of Board Meeting-Sep-22.pdf.txt
+10|23506|Outcome of Board Meeting-Sep-23.pdf.txt
+10|27592|Outcome of Board Meeting-Sep-24.pdf.txt
+1|1389|Outcome of Board Meeting-Sep-25.pdf.txt
+1|1422|Outcome of Board Meeting-Sep-26.pdf.txt
+6|10444|Outcome of Board meeting-Mar-25.pdf.txt
+1|1282|PAID-CHALLAN-14.-Form_GNL-1-VTL.pdf.txt
+7|12247|Policy For Procedure Of Inquiry In Case Of Leak Of Unpublished Price Sensitive.pdf.txt
+1|1498|Policy-on-Materiality-of-Information.pdf.txt
+10|16992|Related Party Transaction Policy.pdf.txt
+5|6330|Risk-management-policy.pdf.txt
+2|1293|SH-13-Nomination-form-Shareholders.pdf.txt
+6|9437|Scrutinizer Report 2017.pdf.txt
+4|8801|Scrutinizer Report 2018.pdf.txt
+7|13274|Scrutinizer Report 2020.pdf.txt
+5|10003|Scrutinizer Report 2021.pdf.txt
+7|13496|Scrutinizer Report 2023.pdf.txt
+7|13020|Scrutinizer report 2019.pdf.txt
+5|10793|Scrutinizer report 2022.pdf.txt
+27|19176|Share-Holding-Pattern-30-06-2016.pdf.txt
+19|17728|Share-Holding-Pattern-30-06-2017.pdf.txt
+19|19452|Share-Holding-Pattern-30-06-2018.pdf.txt
+20|18883|Share-Holding-Pattern-30-06-2019.pdf.txt
+19|18259|Share-Holding-Pattern-30-06-2020.pdf.txt
+20|20937|Share-Holding-Pattern-30-06-2021.pdf.txt
+19|21731|Share-Holding-Pattern-30-06-2022.pdf.txt
+18|16932|Share-Holding-Pattern-30-06-2023.pdf.txt
+21|18242|Share-Holding-Pattern-30-06-24.pdf.txt
+27|19158|Share-Holding-Pattern-30-09-2016.pdf.txt
+19|17707|Share-Holding-Pattern-30-09-2017.pdf.txt
+19|17238|Share-Holding-Pattern-30-09-2018.pdf.txt
+19|18204|Share-Holding-Pattern-30-09-2019.pdf.txt
+19|18188|Share-Holding-Pattern-30-09-2020.pdf.txt
+23|23854|Share-Holding-Pattern-30-09-2021.pdf.txt
+20|22049|Share-Holding-Pattern-30-09-2022.pdf.txt
+20|19655|Share-Holding-Pattern-30-09-2023.pdf.txt
+18|16142|Share-Holding-Pattern-30-09-2024.pdf.txt
+19|20008|Share-Holding-Pattern-31-03-2017.pdf.txt
+19|19347|Share-Holding-Pattern-31-03-2018.pdf.txt
+19|17239|Share-Holding-Pattern-31-03-2019.pdf.txt
+26|17813|Share-Holding-Pattern-31-03-2020.pdf.txt
+19|20276|Share-Holding-Pattern-31-03-2021.pdf.txt
+27|18872|Share-Holding-Pattern-31-03-2022.pdf.txt
+18|17975|Share-Holding-Pattern-31-03-2023.pdf.txt
+16|19731|Share-Holding-Pattern-31-03-2024.pdf.txt
+24|17384|Share-Holding-Pattern-31-12-2016.pdf.txt
+21|20360|Share-Holding-Pattern-31-12-2017.pdf.txt
+19|17232|Share-Holding-Pattern-31-12-2018.pdf.txt
+26|18378|Share-Holding-Pattern-31-12-2019.pdf.txt
+19|19735|Share-Holding-Pattern-31-12-2020.pdf.txt
+20|21947|Share-Holding-Pattern-31-12-2021.pdf.txt
+28|18592|Share-Holding-Pattern-31-12-2022.pdf.txt
+15|19582|Share-Holding-Pattern-31-12-2023.pdf.txt
+18|18958|Share-Holding-Pattern-31-12-2024.pdf.txt
+18|16236|Share-Holding-Pattern-31.03.2025.pdf.txt
+1|2938|Shareholder_Letter_Revised.pdf.txt
+7|12289|Shareholding Pattern-30-06-2025.pdf.txt
+7|12466|Shareholding Pattern-30-06-2026.pdf.txt
+7|12405|Shareholding Pattern-30-09-2025.pdf.txt
+7|13071|Shareholding Pattern-30-09-2026.pdf.txt
+7|12332|Shareholding Pattern-31-03-2026.pdf.txt
+7|12479|Shareholding Pattern-31-12-2025.pdf.txt
+2|6706|Statement-of-Standalone-Unaudited-Financial-Results-for-the-Quarter-Ended-on-30-06-24.pdf.txt
+2|6584|Terms and Conditions for Appointment of Independent Directors.....pdf.txt
+2|6757|UNAUDITED FINANCIAL RESULTS OF QUARTER ENDED 31-12-25.pdf.txt
+1|3451|UNAUDITED-FINANCIAL-RESULT-OF-QUARTER-ENDED-30-06-2016.pdf.txt
+2|4367|UNAUDITED-FINANCIAL-RESULT-OF-QUARTER-ENDED-30-06-2017.pdf.txt
+2|4051|UNAUDITED-FINANCIAL-RESULT-OF-QUARTER-ENDED-30-06-2018.pdf.txt
+2|5635|UNAUDITED-FINANCIAL-RESULT-OF-QUARTER-ENDED-30-09-2016.pdf.txt
+2|6454|UNAUDITED-FINANCIAL-RESULT-OF-QUARTER-ENDED-30-09-2017.pdf.txt
+1|3877|UNAUDITED-FINANCIAL-RESULT-OF-QUARTER-ENDED-31-12-2016.pdf.txt
+5|13578|UNAUDITED-FINANCIAL-RESULTS-OF-QUARTER-ENDED-30-09-24.pdf.txt
+5|13001|UNAUDITED-FINANCIAL-RESULTS-OF-QUARTER-ENDED-30-09-25.pdf.txt
+2|4094|UNAUDITED-FINANCIAL-RESULTS-OF-QUARTER-ENDED-30-6-19.pdf.txt
+2|4295|UNAUDITED-FINANCIAL-RESULTS-OF-QUARTER-ENDED-30-6-20.pdf.txt
+2|4643|UNAUDITED-FINANCIAL-RESULTS-OF-QUARTER-ENDED-30-6-21.pdf.txt
+1|3386|UNAUDITED-FINANCIAL-RESULTS-OF-QUARTER-ENDED-30-6-23.pdf.txt
+2|6655|UNAUDITED-FINANCIAL-RESULTS-OF-QUARTER-ENDED-30-6-25.pdf.txt
+2|3965|UNAUDITED-FINANCIAL-RESULTS-OF-QUARTER-ENDED-30-6-26.pdf.txt
+1|4083|UNAUDITED-FINANCIAL-RESULTS-OF-QUARTER-ENDED-30-9-18.pdf.txt
+4|9446|UNAUDITED-FINANCIAL-RESULTS-OF-QUARTER-ENDED-30-9-19.pdf.txt
+3|7252|UNAUDITED-FINANCIAL-RESULTS-OF-QUARTER-ENDED-30-9-20.pdf.txt
+4|9702|UNAUDITED-FINANCIAL-RESULTS-OF-QUARTER-ENDED-30-9-21.pdf.txt
+3|9316|UNAUDITED-FINANCIAL-RESULTS-OF-QUARTER-ENDED-30-9-22.pdf.txt
+4|9438|UNAUDITED-FINANCIAL-RESULTS-OF-QUARTER-ENDED-30-9-23.pdf.txt
+4|9821|UNAUDITED-FINANCIAL-RESULTS-OF-QUARTER-ENDED-30-9-26.pdf.txt
+1|4843|UNAUDITED-FINANCIAL-RESULTS-OF-QUARTER-ENDED-31-12-18.pdf.txt
+1|4458|UNAUDITED-FINANCIAL-RESULTS-OF-QUARTER-ENDED-31-12-19.pdf.txt
+2|5601|UNAUDITED-FINANCIAL-RESULTS-OF-QUARTER-ENDED-31-12-20.pdf.txt
+1|4388|UNAUDITED-FINANCIAL-RESULTS-OF-QUARTER-ENDED-31-12-21.pdf.txt
+1|4054|UNAUDITED-FINANCIAL-RESULTS-OF-QUARTER-ENDED-31-12-22.pdf.txt
+1|3728|UNAUDITED-FINANCIAL-RESULTS-OF-QUARTER-ENDED-31-12-23.pdf.txt
+2|5414|UNAUDITED-FINANCIAL-RESULTS-OF-QUARTER-ENDED-31-12-24.pdf.txt
+151|384388|VIKRAM ANNUAL_REPORT_03.09.2026_.pdf.txt
+14|21877|VOTING RESULT - Scrutinizer Report (1).pdf.txt
+19|27529|VOTING RESULT - Scrutinizer Report.pdf.txt
+22|13866|VOTING RESULT 2022.pdf.txt
+13|9539|VOTING RESULTS 2017.pdf.txt
+1|4735|VTIL_GUIDE_BLOG_WEB_VERSION 1.pdf.txt
+10|16992|Vikram_Related Party Transaction Policy.pdf.txt
+42|106387|Vikram_Thermo Signed altered MOA.pdf.txt
+20|14949|Voting Result.pdf.txt
+17|26124|Voting Results - Scrutinizers Report.pdf.txt
+14|7088|Voting Results 2018.pdf.txt
+31|15564|Voting Results 2019.pdf.txt
+34|16915|Voting Results 2020.pdf.txt
+22|10631|Voting Results 2021.pdf.txt
+31|17351|Voting Results 2023.pdf.txt
+2|2490|WHISTLE-BLOWER-POLICY.pdf.txt
+2|2490|WHISTLE-BLOWER-POLICY_2.pdf.txt
+7|22606|corporate-governance-report-2014-15.pdf.txt
+13|14015|corporate-governance-report-2015-16.pdf.txt
+1|3022|list-of-shres-to-be-transfered-to-IEPF.pdf.txt
