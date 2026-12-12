@@ -1,0 +1,1958 @@
+{
+ "530477": {
+  "primary": "Pharma excipients",
+  "secondary": "",
+  "basis": "M",
+  "note": "Pharma co-polymer 'Drug Coat' excipients"
+ },
+ "NAVINFLUOR": {
+  "primary": "Fluorochemicals",
+  "secondary": "Specialty / custom synthesis",
+  "basis": "T",
+  "note": "Cryolite & refrigerant gases 39%, HF & fluorine chemicals 44%, other 17%"
+ },
+ "CLEAN": {
+  "primary": "Performance additives & industrial specialties",
+  "secondary": "Organic intermediates",
+  "basis": "T",
+  "note": "Performance chemicals 72%, pharma & agro intermediates 19%, FMCG chemicals 9%"
+ },
+ "ELLEN": {
+  "primary": "Industrial gases",
+  "secondary": "",
+  "basis": "T",
+  "note": "Gases 70%, gas services 27%"
+ },
+ "LINDEINDIA": {
+  "primary": "Industrial gases",
+  "secondary": "",
+  "basis": "M",
+  "note": "Industrial & medical gases plus engineering"
+ },
+ "AETHER": {
+  "primary": "Specialty / custom synthesis",
+  "secondary": "",
+  "basis": "M",
+  "note": "Advanced intermediates & specialty chemicals for pharma, agro, materials"
+ },
+ "PAUSHAKLTD": {
+  "primary": "Organic intermediates",
+  "secondary": "Specialty / custom synthesis",
+  "basis": "T",
+  "note": "Specialty chemicals & intermediates 99.6%"
+ },
+ "SOLARINDS": {
+  "primary": "Explosives",
+  "secondary": "",
+  "basis": "T",
+  "note": "Industrial explosives & initiating systems 98%"
+ },
+ "506579": {
+  "primary": "Trading",
+  "secondary": "",
+  "basis": "M",
+  "note": "No manufacturing; trading & investment only"
+ },
+ "ALUFLUOR": {
+  "primary": "Fluorochemicals",
+  "secondary": "Basic inorganics",
+  "basis": "M",
+  "note": "Single product: aluminium fluoride for smelters"
+ },
+ "FLUOROCHEM": {
+  "primary": "Fluorochemicals",
+  "secondary": "Polymers & resins",
+  "basis": "T",
+  "note": "Fluoropolymers 61%, fluorochemicals 24%, bulk chemicals 14%"
+ },
+ "PRIVISCL": {
+  "primary": "Flavours & fragrances",
+  "secondary": "",
+  "basis": "T",
+  "note": "Aroma chemicals 100%"
+ },
+ "VINATIORGA": {
+  "primary": "Organic intermediates",
+  "secondary": "",
+  "basis": "M",
+  "note": "Specialty chemicals & organic intermediates"
+ },
+ "524218": {
+  "primary": "Organic intermediates",
+  "secondary": "Pharma intermediates & APIs",
+  "basis": "M",
+  "note": "Pyridine & derivatives, picolines, some bulk drugs"
+ },
+ "PIDILITIND": {
+  "primary": "Adhesives & construction chemicals",
+  "secondary": "Dyes, pigments & intermediates",
+  "basis": "T",
+  "note": "Adhesives & sealants 58%, pigments/paint chemicals/resins 36%"
+ },
+ "ANURAS": {
+  "primary": "Specialty / custom synthesis",
+  "secondary": "Agrochemicals",
+  "basis": "M",
+  "note": "Custom-synthesised agro, pharma, electronic & personal-care molecules"
+ },
+ "GHCL": {
+  "primary": "Basic inorganics",
+  "secondary": "",
+  "basis": "T",
+  "note": "Soda ash 96%"
+ },
+ "ELANTAS": {
+  "primary": "Polymers & resins",
+  "secondary": "Adhesives & construction chemicals",
+  "basis": "M",
+  "note": "Electrical insulation resins & construction chemicals"
+ },
+ "JYOTIRES": {
+  "primary": "Adhesives & construction chemicals",
+  "secondary": "",
+  "basis": "M",
+  "note": "Wood adhesives"
+ },
+ "BALAMINES": {
+  "primary": "Organic intermediates",
+  "secondary": "Pharma excipients",
+  "basis": "T",
+  "note": "Aliphatic amines 33%, specialty chemicals 36%, derivatives 31%"
+ },
+ "FINEORG": {
+  "primary": "Performance additives & industrial specialties",
+  "secondary": "Food, nutrition & bio-ingredients",
+  "basis": "T",
+  "note": "Additives 100% (plastics, food, rubber, coatings)"
+ },
+ "FOSECOIND": {
+  "primary": "Performance additives & industrial specialties",
+  "secondary": "",
+  "basis": "T",
+  "note": "Foundry chemicals & fluxes 100%"
+ },
+ "SRF": {
+  "primary": "Fluorochemicals",
+  "secondary": "Specialty / custom synthesis",
+  "basis": "T",
+  "note": "Fluorochemicals 29%, specialty chemicals 29%, packaging films 20%, tyre cord 13%"
+ },
+ "INDTONER": {
+  "primary": "Performance additives & industrial specialties",
+  "secondary": "",
+  "basis": "M",
+  "note": "Printer toners"
+ },
+ "ALKYLAMINE": {
+  "primary": "Organic intermediates",
+  "secondary": "",
+  "basis": "T",
+  "note": "Aliphatic amines 45%, amine derivatives 31%, specialty 25%"
+ },
+ "EPIGRAL": {
+  "primary": "Basic inorganics",
+  "secondary": "Organic intermediates",
+  "basis": "M",
+  "note": "Chlor-alkali, chloromethanes, CPVC, chlorotoluenes"
+ },
+ "OCCLLTD": {
+  "primary": "Carbon black & rubber chemicals",
+  "secondary": "Basic inorganics",
+  "basis": "M",
+  "note": "Insoluble sulphur for tyres; sulphuric acid & oleum"
+ },
+ "YASHO": {
+  "primary": "Performance additives & industrial specialties",
+  "secondary": "Flavours & fragrances",
+  "basis": "M",
+  "note": "Food antioxidants, aroma, rubber chemicals, lubricant additives"
+ },
+ "SUMICHEM": {
+  "primary": "Agrochemicals",
+  "secondary": "",
+  "basis": "T",
+  "note": "Agri-inputs 94%"
+ },
+ "ACI": {
+  "primary": "Basic inorganics",
+  "secondary": "",
+  "basis": "T",
+  "note": "Marine chemicals (bromine, industrial salt) 99.8%"
+ },
+ "524717": {
+  "primary": "Food, nutrition & bio-ingredients",
+  "secondary": "",
+  "basis": "M",
+  "note": "Peptones, culture media, biological extracts"
+ },
+ "SHARDACROP": {
+  "primary": "Agrochemicals",
+  "secondary": "",
+  "basis": "T",
+  "note": "Herbicides 51%, fungicides 28%, insecticides 21%"
+ },
+ "TATVA": {
+  "primary": "Specialty / custom synthesis",
+  "secondary": "",
+  "basis": "T",
+  "note": "Structure-directing agents 41%, phase-transfer catalysts 23%, pharma/agro intermediates 33%"
+ },
+ "PIIND": {
+  "primary": "Agrochemicals",
+  "secondary": "Specialty / custom synthesis",
+  "basis": "M",
+  "note": "Agro chemicals single segment"
+ },
+ "DHANUKA": {
+  "primary": "Agrochemicals",
+  "secondary": "",
+  "basis": "T",
+  "note": "Agrochemicals"
+ },
+ "HSCL": {
+  "primary": "Carbon black & rubber chemicals",
+  "secondary": "",
+  "basis": "T",
+  "note": "Carbon materials & chemicals 99.6%"
+ },
+ "INDOBORAX": {
+  "primary": "Basic inorganics",
+  "secondary": "",
+  "basis": "M",
+  "note": "Boron chemicals"
+ },
+ "VIDHIING": {
+  "primary": "Dyes, pigments & intermediates",
+  "secondary": "Food, nutrition & bio-ingredients",
+  "basis": "T",
+  "note": "Synthetic food colours 90%, chemical trading 10%"
+ },
+ "531253": {
+  "primary": "Food, nutrition & bio-ingredients",
+  "secondary": "",
+  "basis": "M",
+  "note": "Gelatine, ossein, DCP"
+ },
+ "BEPL": {
+  "primary": "Polymers & resins",
+  "secondary": "",
+  "basis": "T",
+  "note": "ABS & SAN resins 92%"
+ },
+ "DEEPAKNTR": {
+  "primary": "Organic intermediates",
+  "secondary": "Dyes, pigments & intermediates",
+  "basis": "T",
+  "note": "Nitro toluidine, sodium nitrite, EHN, OBA, phenolics"
+ },
+ "526169": {
+  "primary": "Performance additives & industrial specialties",
+  "secondary": "Polymers & resins",
+  "basis": "M",
+  "note": "Performance additives for plastics (masterbatch-type products)"
+ },
+ "TGVSL": {
+  "primary": "Basic inorganics",
+  "secondary": "Organic intermediates",
+  "basis": "T",
+  "note": "Caustic soda 58%, caustic potash 17%, methyl chloride 12%"
+ },
+ "UPL": {
+  "primary": "Agrochemicals",
+  "secondary": "",
+  "basis": "T",
+  "note": "Chemical products (agro) 83%"
+ },
+ "BAYERCROP": {
+  "primary": "Agrochemicals",
+  "secondary": "Food, nutrition & bio-ingredients",
+  "basis": "T",
+  "note": "Agrochemicals 76%, hybrid corn seeds 19%"
+ },
+ "NEOGEN": {
+  "primary": "Organic intermediates",
+  "secondary": "Specialty / custom synthesis",
+  "basis": "T",
+  "note": "Organic chemicals (bromine & lithium-based) 87%, inorganic 13%"
+ },
+ "MANALIPETC": {
+  "primary": "Petrochemicals & solvents",
+  "secondary": "Polymers & resins",
+  "basis": "T",
+  "note": "Propylene glycols 43%, polyols 44%, PO 3%, PGMME 3%"
+ },
+ "LORDSCHLO": {
+  "primary": "Basic inorganics",
+  "secondary": "",
+  "basis": "T",
+  "note": "Caustic soda & other chemicals (single segment)"
+ },
+ "PASUPTAC": {
+  "primary": "Polymers & resins",
+  "secondary": "",
+  "basis": "M",
+  "note": "Acrylic fibre, tow & tops; CPP film; new grain ethanol plant"
+ },
+ "CHEMCON": {
+  "primary": "Pharma intermediates & APIs",
+  "secondary": "Organic intermediates",
+  "basis": "M",
+  "note": "HMDS & CMIC (pharma reagents), oilfield chemicals"
+ },
+ "FCL": {
+  "primary": "Textile & leather chemicals",
+  "secondary": "Surfactants & oleochemicals",
+  "basis": "T",
+  "note": "Textile, oil & gas, hygiene & cleaning chemicals"
+ },
+ "544036": {
+  "primary": "Dyes, pigments & intermediates",
+  "secondary": "Food, nutrition & bio-ingredients",
+  "basis": "M",
+  "note": "Food/pharma/cosmetic colourants, inkjet & pond dyes"
+ },
+ "VISHNU": {
+  "primary": "Basic inorganics",
+  "secondary": "",
+  "basis": "T",
+  "note": "Basic chemicals 99% (chromium, barium, strontium compounds)"
+ },
+ "RAIN": {
+  "primary": "Carbon black & rubber chemicals",
+  "secondary": "Polymers & resins",
+  "basis": "T",
+  "note": "Carbon products (CPC, coal tar pitch) 73%, advanced materials 19%, cement 7%"
+ },
+ "ISHANCH": {
+  "primary": "Dyes, pigments & intermediates",
+  "secondary": "",
+  "basis": "M",
+  "note": "Chemicals for dyes & pigments"
+ },
+ "IPL": {
+  "primary": "Agrochemicals",
+  "secondary": "Pharma intermediates & APIs",
+  "basis": "T",
+  "note": "Pesticides 97% (technicals, formulations, APIs)"
+ },
+ "GRAUWEIL": {
+  "primary": "Performance additives & industrial specialties",
+  "secondary": "Paints, coatings & inks",
+  "basis": "T",
+  "note": "Surface-finishing chemicals, paints & lubricants 88%, engineering 8%"
+ },
+ "CHEMCRUX": {
+  "primary": "Pharma intermediates & APIs",
+  "secondary": "",
+  "basis": "M",
+  "note": "Bulk drug intermediates (single segment)"
+ },
+ "506854": {
+  "primary": "Fluorochemicals",
+  "secondary": "Basic inorganics",
+  "basis": "T",
+  "note": "Fluorine-based chemicals 100% (HF, speciality fluorides, sulphuric acid)"
+ },
+ "JUBLINGREA": {
+  "primary": "Specialty / custom synthesis",
+  "secondary": "Food, nutrition & bio-ingredients",
+  "basis": "T",
+  "note": "Pyridines, fine chem, crop chem & CDMO 44%; nutrition & health 38%; acetyls 18%"
+ },
+ "TRANSPEK": {
+  "primary": "Organic intermediates",
+  "secondary": "",
+  "basis": "T",
+  "note": "Acid chlorides 100% (chlorine & sulphur chemistry)"
+ },
+ "MANORG": {
+  "primary": "Flavours & fragrances",
+  "secondary": "Polymers & resins",
+  "basis": "M",
+  "note": "Terpenes (camphor) & synthetic resins"
+ },
+ "524336": {
+  "primary": "Dyes, pigments & intermediates",
+  "secondary": "",
+  "basis": "M",
+  "note": "H-Acid dye intermediate"
+ },
+ "BHAGERIA": {
+  "primary": "Dyes, pigments & intermediates",
+  "secondary": "",
+  "basis": "M",
+  "note": "H-Acid, Gamma Acid, Vinyl Sulphone; new plasticizers"
+ },
+ "DYNPRO": {
+  "primary": "Dyes, pigments & intermediates",
+  "secondary": "",
+  "basis": "M",
+  "note": "Dyes & intermediates"
+ },
+ "507645": {
+  "primary": "Textile & leather chemicals",
+  "secondary": "",
+  "basis": "M",
+  "note": "Synthetic organic tanning substances"
+ },
+ "AARTIIND": {
+  "primary": "Organic intermediates",
+  "secondary": "",
+  "basis": "M",
+  "note": "Benzene-based chemical intermediates (B2B)"
+ },
+ "GNFC": {
+  "primary": "Fertilisers",
+  "secondary": "Basic inorganics",
+  "basis": "M",
+  "note": "Fertilisers & industrial chemicals"
+ },
+ "IGPL": {
+  "primary": "Petrochemicals & solvents",
+  "secondary": "",
+  "basis": "M",
+  "note": "Phthalic anhydride (~50% India share)"
+ },
+ "CHAMBLFERT": {
+  "primary": "Fertilisers",
+  "secondary": "Agrochemicals",
+  "basis": "T",
+  "note": "Urea 58%, DAP 16%, NPK 14%, pesticides 4%"
+ },
+ "BHAGCHEM": {
+  "primary": "Agrochemicals",
+  "secondary": "",
+  "basis": "T",
+  "note": "Insecticides, fungicides, herbicides & intermediates 100%"
+ },
+ "BHARATRAS": {
+  "primary": "Agrochemicals",
+  "secondary": "",
+  "basis": "T",
+  "note": "Agrochemicals 100%"
+ },
+ "BESTAGRO": {
+  "primary": "Agrochemicals",
+  "secondary": "",
+  "basis": "T",
+  "note": "Insecticides 54%, herbicides 26%, fungicides 14%"
+ },
+ "VALIANTORG": {
+  "primary": "Organic intermediates",
+  "secondary": "",
+  "basis": "M",
+  "note": "Chlorophenol derivatives"
+ },
+ "ASAHISONG": {
+  "primary": "Dyes, pigments & intermediates",
+  "secondary": "",
+  "basis": "M",
+  "note": "Phthalocyanine blue & azo pigments"
+ },
+ "CHEMBONDCH": {
+  "primary": "Water treatment chemicals",
+  "secondary": "Performance additives & industrial specialties",
+  "basis": "M",
+  "note": "Water technologies & specialty chemicals"
+ },
+ "PCBL": {
+  "primary": "Carbon black & rubber chemicals",
+  "secondary": "",
+  "basis": "T",
+  "note": "Carbon black (chemical products 97%)"
+ },
+ "540204": {
+  "primary": "Pharma intermediates & APIs",
+  "secondary": "",
+  "basis": "M",
+  "note": "Specialty chemicals, fine chemicals & APIs; moving into formulations"
+ },
+ "SHIVALIK": {
+  "primary": "Agrochemicals",
+  "secondary": "Pharma intermediates & APIs",
+  "basis": "T",
+  "note": "Agrochemicals 89%, pharma API 5%, R&D 6%"
+ },
+ "GUJALKALI": {
+  "primary": "Basic inorganics",
+  "secondary": "Organic intermediates",
+  "basis": "T",
+  "note": "Caustic soda 44%, food-grade phosphoric acid 9%, methylene chloride 7%"
+ },
+ "544472": {
+  "primary": "Performance additives & industrial specialties",
+  "secondary": "Polymers & resins",
+  "basis": "M",
+  "note": "Masterbatches, additives & compounds"
+ },
+ "RALLIS": {
+  "primary": "Agrochemicals",
+  "secondary": "",
+  "basis": "M",
+  "note": "Insecticides, fungicides, herbicides, plant health"
+ },
+ "544582": {
+  "primary": "Dyes, pigments & intermediates",
+  "secondary": "Textile & leather chemicals",
+  "basis": "M",
+  "note": "Reactive dyes for textiles"
+ },
+ "SPLPETRO": {
+  "primary": "Polymers & resins",
+  "secondary": "Petrochemicals & solvents",
+  "basis": "T",
+  "note": "Polystyrene, EPS, ABS & compounds 80%, styrene monomer 20%"
+ },
+ "STYRENIX": {
+  "primary": "Polymers & resins",
+  "secondary": "",
+  "basis": "T",
+  "note": "Engineering polymers (ABS, polystyrene) 100%"
+ },
+ "TUTIALKA": {
+  "primary": "Basic inorganics",
+  "secondary": "",
+  "basis": "M",
+  "note": "Soda ash, sodium bicarbonate, ammonium chloride"
+ },
+ "ROSSARI": {
+  "primary": "Textile & leather chemicals",
+  "secondary": "Surfactants & oleochemicals",
+  "basis": "M",
+  "note": "Specialty chemicals for textiles, home & personal care, animal health & nutrition"
+ },
+ "PLATIND": {
+  "primary": "Performance additives & industrial specialties",
+  "secondary": "Polymers & resins",
+  "basis": "M",
+  "note": "PVC stabilisers & polymer additives"
+ },
+ "544460": {
+  "primary": "Pharma excipients",
+  "secondary": "Organic intermediates",
+  "basis": "M",
+  "note": "Sodium CMC, SSG, CCS, magnesium stearate; sodium monochloroacetate"
+ },
+ "TNPETRO": {
+  "primary": "Petrochemicals & solvents",
+  "secondary": "Basic inorganics",
+  "basis": "T",
+  "note": "Linear alkyl benzene 86%, caustic soda/chlorine 8%, PO 3%"
+ },
+ "ARIES": {
+  "primary": "Fertilisers",
+  "secondary": "Agrochemicals",
+  "basis": "T",
+  "note": "Agri-inputs (crop nutrition) 100%"
+ },
+ "SUNSHIEL": {
+  "primary": "Surfactants & oleochemicals",
+  "secondary": "Performance additives & industrial specialties",
+  "basis": "M",
+  "note": "Ethoxylates & antioxidant-based products"
+ },
+ "SHK": {
+  "primary": "Flavours & fragrances",
+  "secondary": "",
+  "basis": "T",
+  "note": "Fragrances, aroma ingredients & flavours 100%"
+ },
+ "AMAL": {
+  "primary": "Basic inorganics",
+  "secondary": "",
+  "basis": "M",
+  "note": "Sulphuric acid, oleum, SO2, SO3"
+ },
+ "STALLION": {
+  "primary": "Fluorochemicals",
+  "secondary": "Industrial gases",
+  "basis": "M",
+  "note": "Refrigerant (HFC/HFO) & specialty gases"
+ },
+ "PUNJABCHEM": {
+  "primary": "Agrochemicals",
+  "secondary": "Pharma intermediates & APIs",
+  "basis": "M",
+  "note": "Agrochemicals, specialty, pharma & industrial chemicals"
+ },
+ "GALAXYSURF": {
+  "primary": "Surfactants & oleochemicals",
+  "secondary": "",
+  "basis": "T",
+  "note": "Organic chemicals for home & personal care 100%"
+ },
+ "SHREEPUSHK": {
+  "primary": "Dyes, pigments & intermediates",
+  "secondary": "Fertilisers",
+  "basis": "T",
+  "note": "Chemicals, dyes & intermediates 54%, fertilisers 40%, cattle feed 6%"
+ },
+ "EXCELINDUS": {
+  "primary": "Organic intermediates",
+  "secondary": "Agrochemicals",
+  "basis": "M",
+  "note": "Phosphorus chemistry: agro & specialty intermediates, polymer additives, pharma"
+ },
+ "AMNPLST": {
+  "primary": "Organic intermediates",
+  "secondary": "",
+  "basis": "T",
+  "note": "Gas-treating solvents 44%, alkanolamines 33%, EO/PO derivatives 11%, morpholines 10%"
+ },
+ "PRIMO": {
+  "primary": "Basic inorganics",
+  "secondary": "",
+  "basis": "M",
+  "note": "Chlor-alkali"
+ },
+ "544205": {
+  "primary": "Basic inorganics",
+  "secondary": "",
+  "basis": "M",
+  "note": "Hydrogen peroxide, peracetic acid, hydrogen"
+ },
+ "500449": {
+  "primary": "Petrochemicals & solvents",
+  "secondary": "",
+  "basis": "M",
+  "note": "Phenol, acetone, hydrogen peroxide"
+ },
+ "544611": {
+  "primary": "Agrochemicals",
+  "secondary": "",
+  "basis": "M",
+  "note": "Pesticide formulations, technicals, biologicals"
+ },
+ "GSPCROP": {
+  "primary": "Agrochemicals",
+  "secondary": "",
+  "basis": "M",
+  "note": "Technical-grade active ingredients & intermediates"
+ },
+ "KHAICHEM": {
+  "primary": "Fertilisers",
+  "secondary": "Basic inorganics",
+  "basis": "T",
+  "note": "Single super phosphate 82%, sulphuric acid 18%"
+ },
+ "513353": {
+  "primary": "Basic inorganics",
+  "secondary": "",
+  "basis": "M",
+  "note": "Synthetic rutile & titanium/iron products from ilmenite"
+ },
+ "BODALCHEM": {
+  "primary": "Dyes, pigments & intermediates",
+  "secondary": "Basic inorganics",
+  "basis": "T",
+  "note": "Caustic soda 18%, H-acid 16%, vinyl sulphone 11%, dyestuffs & others 55%"
+ },
+ "INSECTICID": {
+  "primary": "Agrochemicals",
+  "secondary": "",
+  "basis": "T",
+  "note": "Insecticides 49%, herbicides 37%, fungicides 10%"
+ },
+ "TATACHEM": {
+  "primary": "Basic inorganics",
+  "secondary": "",
+  "basis": "M",
+  "note": "Soda ash & related (glass, detergent customers)"
+ },
+ "524592": {
+  "primary": "Dyes, pigments & intermediates",
+  "secondary": "Performance additives & industrial specialties",
+  "basis": "M",
+  "note": "Digital printing inks & dyes for textiles"
+ },
+ "JGCHEM": {
+  "primary": "Carbon black & rubber chemicals",
+  "secondary": "Basic inorganics",
+  "basis": "M",
+  "note": "Zinc oxide (mainly for rubber & tyres)"
+ },
+ "RAMAPHO": {
+  "primary": "Fertilisers",
+  "secondary": "Basic inorganics",
+  "basis": "T",
+  "note": "Single super phosphate 71%, sulphuric acid & oleum 19%"
+ },
+ "530627": {
+  "primary": "Dyes, pigments & intermediates",
+  "secondary": "Water treatment chemicals",
+  "basis": "M",
+  "note": "Dyestuff, organic pigments & intermediates; membrane/water treatment"
+ },
+ "LXCHEM": {
+  "primary": "Petrochemicals & solvents",
+  "secondary": "Specialty / custom synthesis",
+  "basis": "T",
+  "note": "Essentials (acetyls: ethyl acetate etc.) 71%, specialty 29%"
+ },
+ "DDEVPLSTIK": {
+  "primary": "Polymers & resins",
+  "secondary": "",
+  "basis": "T",
+  "note": "PVC compounds 87%, polyethylene compounds 11%"
+ },
+ "544369": {
+  "primary": "Explosives",
+  "secondary": "",
+  "basis": "M",
+  "note": "Slurry & emulsion explosives, cast boosters"
+ },
+ "524640": {
+  "primary": "Organic intermediates",
+  "secondary": "",
+  "basis": "M",
+  "note": "Monochloroacetic acid, SMCA, chloroacetyl chloride"
+ },
+ "DMCC": {
+  "primary": "Basic inorganics",
+  "secondary": "Organic intermediates",
+  "basis": "M",
+  "note": "Sulphur chemistry (sulphuric acid derivatives) for pharma, detergents, agro"
+ },
+ "COROMANDEL": {
+  "primary": "Fertilisers",
+  "secondary": "Agrochemicals",
+  "basis": "T",
+  "note": "Nutrients & crop protection 100%"
+ },
+ "ADVANCE": {
+  "primary": "Agrochemicals",
+  "secondary": "",
+  "basis": "M",
+  "note": "Technical-grade agrochemicals"
+ },
+ "DHARMAJ": {
+  "primary": "Agrochemicals",
+  "secondary": "",
+  "basis": "M",
+  "note": "Active ingredients, intermediates, formulations"
+ },
+ "NOCIL": {
+  "primary": "Carbon black & rubber chemicals",
+  "secondary": "",
+  "basis": "M",
+  "note": "Rubber chemicals (India's largest)"
+ },
+ "GEMAROMA": {
+  "primary": "Flavours & fragrances",
+  "secondary": "",
+  "basis": "M",
+  "note": "Mint, clove, cooling agents, citral chemistry"
+ },
+ "SUDARSHAN": {
+  "primary": "Pharma intermediates & APIs",
+  "secondary": "Trading",
+  "basis": "M",
+  "note": "APIs, pharma job work, chemical & solvent trading"
+ },
+ "FAIRCHEMOR": {
+  "primary": "Surfactants & oleochemicals",
+  "secondary": "",
+  "basis": "T",
+  "note": "Dimer acid, fatty acids 94%"
+ },
+ "SUDARCOLOR": {
+  "primary": "Dyes, pigments & intermediates",
+  "secondary": "",
+  "basis": "T",
+  "note": "Dyes & pigments 74%, prepared pigments"
+ },
+ "PARADEEP": {
+  "primary": "Fertilisers",
+  "secondary": "",
+  "basis": "T",
+  "note": "Complex fertilisers 64%, urea 15%, fertiliser trading 17%"
+ },
+ "543934": {
+  "primary": "Explosives",
+  "secondary": "Performance additives & industrial specialties",
+  "basis": "M",
+  "note": "Ammonium nitrate conversion; AdBlue (DEF)"
+ },
+ "DCW": {
+  "primary": "Basic inorganics",
+  "secondary": "Polymers & resins",
+  "basis": "T",
+  "note": "Caustic soda 36%, PVC 25%, CPVC 17%, soda ash 11%, SIOP 10%"
+ },
+ "ANDHRSUGAR": {
+  "primary": "Basic inorganics",
+  "secondary": "Surfactants & oleochemicals",
+  "basis": "M",
+  "note": "Sugar, caustic soda, soaps, fatty acids, industrial alcohol, acetic & sulphuric acid, propellants (diversified)"
+ },
+ "IVP": {
+  "primary": "Performance additives & industrial specialties",
+  "secondary": "Adhesives & construction chemicals",
+  "basis": "M",
+  "note": "Foundry chemicals, PU formulations for footwear, packaging adhesives"
+ },
+ "JUBLCPL": {
+  "primary": "Polymers & resins",
+  "secondary": "Fertilisers",
+  "basis": "M",
+  "note": "Performance polymers (latex, adhesives) & SSP/crop nutrition"
+ },
+ "PREMEXPLN": {
+  "primary": "Explosives",
+  "secondary": "",
+  "basis": "T",
+  "note": "Defence & space 81%, bulk explosives 19%"
+ },
+ "NOVAAGRI": {
+  "primary": "Fertilisers",
+  "secondary": "Agrochemicals",
+  "basis": "M",
+  "note": "Crop nutrition, crop protection, biostimulants"
+ },
+ "SPIC": {
+  "primary": "Fertilisers",
+  "secondary": "",
+  "basis": "T",
+  "note": "Neem-coated urea 92%"
+ },
+ "SUDARSCHEM": {
+  "primary": "Dyes, pigments & intermediates",
+  "secondary": "",
+  "basis": "T",
+  "note": "Dyes & pigments 98%"
+ },
+ "544551": {
+  "primary": "Trading",
+  "secondary": "",
+  "basis": "M",
+  "note": "Distributor of Borouge PE & PP polymers"
+ },
+ "AARTISURF": {
+  "primary": "Surfactants & oleochemicals",
+  "secondary": "",
+  "basis": "M",
+  "note": "Specialty surfactants for home, personal care & industrial"
+ },
+ "CHEMBOND": {
+  "primary": "Paints, coatings & inks",
+  "secondary": "Adhesives & construction chemicals",
+  "basis": "M",
+  "note": "Coatings, automotive sealants, metal treatment, adhesives, animal health"
+ },
+ "AGARIND": {
+  "primary": "Petrochemicals & solvents",
+  "secondary": "",
+  "basis": "T",
+  "note": "Bitumen & bituminous products 96%"
+ },
+ "539230": {
+  "primary": "Dyes, pigments & intermediates",
+  "secondary": "Organic intermediates",
+  "basis": "M",
+  "note": "Dyes & specialty intermediates for agro/specialty companies"
+ },
+ "524624": {
+  "primary": "Industrial gases",
+  "secondary": "",
+  "basis": "T",
+  "note": "LPG bottling"
+ },
+ "524818": {
+  "primary": "Dyes, pigments & intermediates",
+  "secondary": "",
+  "basis": "M",
+  "note": "Acid, direct & solvent dyes"
+ },
+ "OAL": {
+  "primary": "Flavours & fragrances",
+  "secondary": "",
+  "basis": "T",
+  "note": "Camphor & terpenes 32%, F&F 30%, specialty aroma 34%"
+ },
+ "524204": {
+  "primary": "Fertilisers",
+  "secondary": "",
+  "basis": "M",
+  "note": "Fertilisers"
+ },
+ "ALKALI": {
+  "primary": "Organic intermediates",
+  "secondary": "Pharma intermediates & APIs",
+  "basis": "M",
+  "note": "Sodium derivatives, cyclic compounds & fine chemicals"
+ },
+ "KANCHI": {
+  "primary": "Flavours & fragrances",
+  "secondary": "",
+  "basis": "M",
+  "note": "Camphor & allied products"
+ },
+ "507515": {
+  "primary": "Food, nutrition & bio-ingredients",
+  "secondary": "",
+  "basis": "M",
+  "note": "Gelatine, ossein, DCP"
+ },
+ "544265": {
+  "primary": "Petrochemicals & solvents",
+  "secondary": "",
+  "basis": "M",
+  "note": "Bitumen emulsion & modified bitumen"
+ },
+ "526159": {
+  "primary": "Adhesives & construction chemicals",
+  "secondary": "Textile & leather chemicals",
+  "basis": "M",
+  "note": "Adhesives, binders, textile & construction chemicals"
+ },
+ "531257": {
+  "primary": "Trading",
+  "secondary": "",
+  "basis": "M",
+  "note": "Former pigment maker; now chemical & agri-product trading"
+ },
+ "531227": {
+  "primary": "Polymers & resins",
+  "secondary": "",
+  "basis": "M",
+  "note": "Laminate sheets"
+ },
+ "SRD": {
+  "primary": "Trading",
+  "secondary": "Dyes, pigments & intermediates",
+  "basis": "M",
+  "note": "Dyes & chemicals (trading)"
+ },
+ "RCF": {
+  "primary": "Fertilisers",
+  "secondary": "Basic inorganics",
+  "basis": "T",
+  "note": "Urea 43%, traded fertilisers 32%, complex fertilisers 15%, industrial chemicals"
+ },
+ "530883": {
+  "primary": "Agrochemicals",
+  "secondary": "",
+  "basis": "M",
+  "note": "Crop protection (single segment)"
+ },
+ "ZUARI": {
+  "primary": "Fertilisers",
+  "secondary": "Trading",
+  "basis": "M",
+  "note": "Fertilisers; exited manufacturing after Mahad plant sale"
+ },
+ "542123": {
+  "primary": "Fertilisers",
+  "secondary": "Basic inorganics",
+  "basis": "M",
+  "note": "Fertilisers, crop protection, nutrients, acids"
+ },
+ "BASF": {
+  "primary": "Polymers & resins",
+  "secondary": "Agrochemicals",
+  "basis": "T",
+  "note": "PU systems 13%, aroma 9%, dispersions 9%, MDI 6%, fungicides 5% (diversified)"
+ },
+ "544272": {
+  "primary": "Trading",
+  "secondary": "Petrochemicals & solvents",
+  "basis": "M",
+  "note": "Hydrocarbon-based specialty chemicals distribution"
+ },
+ "MADRASFERT": {
+  "primary": "Fertilisers",
+  "secondary": "",
+  "basis": "T",
+  "note": "Chemical fertilisers 99%"
+ },
+ "524687": {
+  "primary": "Fertilisers",
+  "secondary": "",
+  "basis": "T",
+  "note": "SSP 45%, seeds 24%, NPK 11%"
+ },
+ "NACLIND": {
+  "primary": "Agrochemicals",
+  "secondary": "",
+  "basis": "T",
+  "note": "Agri inputs (crop protection) 100%"
+ },
+ "HERANBA": {
+  "primary": "Agrochemicals",
+  "secondary": "",
+  "basis": "T",
+  "note": "Insecticides, herbicides, fungicides, public health 100%"
+ },
+ "544772": {
+  "primary": "Trading",
+  "secondary": "Polymers & resins",
+  "basis": "M",
+  "note": "Polymer & petrochemical trading; battery cell venture"
+ },
+ "543497": {
+  "primary": "Textile & leather chemicals",
+  "secondary": "Dyes, pigments & intermediates",
+  "basis": "M",
+  "note": "Textile auxiliaries & printing chemicals"
+ },
+ "JAYAGROGN": {
+  "primary": "Surfactants & oleochemicals",
+  "secondary": "",
+  "basis": "M",
+  "note": "Castor oil & derivatives"
+ },
+ "NFL": {
+  "primary": "Fertilisers",
+  "secondary": "Basic inorganics",
+  "basis": "M",
+  "note": "Neem-coated urea; ammonia, nitric acid, AN, sodium nitrite/nitrate"
+ },
+ "GSFC": {
+  "primary": "Fertilisers",
+  "secondary": "Polymers & resins",
+  "basis": "M",
+  "note": "Fertilisers & industrial chemicals (caprolactam, nylon)"
+ },
+ "524748": {
+  "primary": "Pharma intermediates & APIs",
+  "secondary": "",
+  "basis": "M",
+  "note": "Drug intermediates for pharma, agro, cosmetics"
+ },
+ "VINYLINDIA": {
+  "primary": "Trading",
+  "secondary": "",
+  "basis": "M",
+  "note": "Chemical trading, mainly VAM"
+ },
+ "540550": {
+  "primary": "Adhesives & construction chemicals",
+  "secondary": "",
+  "basis": "M",
+  "note": "Water- & solvent-based adhesives, plywood boards"
+ },
+ "DAICHI": {
+  "primary": "Performance additives & industrial specialties",
+  "secondary": "Textile & leather chemicals",
+  "basis": "M",
+  "note": "Oilfield chemicals, coatings, textile auxiliaries"
+ },
+ "531454": {
+  "primary": "Polymers & resins",
+  "secondary": "",
+  "basis": "M",
+  "note": "Polymer solutions/compounds"
+ },
+ "524576": {
+  "primary": "Dyes, pigments & intermediates",
+  "secondary": "",
+  "basis": "M",
+  "note": "Dye intermediates (N-Methyl J acid)"
+ },
+ "SHIVAAGRO": {
+  "primary": "Fertilisers",
+  "secondary": "",
+  "basis": "M",
+  "note": "SSP & NPK fertilisers"
+ },
+ "INDOKEM": {
+  "primary": "Dyes, pigments & intermediates",
+  "secondary": "Textile & leather chemicals",
+  "basis": "M",
+  "note": "Textile dyes & chemicals"
+ },
+ "TIRUMALCHM": {
+  "primary": "Petrochemicals & solvents",
+  "secondary": "Food, nutrition & bio-ingredients",
+  "basis": "T",
+  "note": "Phthalic & maleic anhydride, malic & fumaric acid 71%"
+ },
+ "542012": {
+  "primary": "Trading",
+  "secondary": "",
+  "basis": "M",
+  "note": "Hydrochloric acid offtake/trading"
+ },
+ "CHEMPLASTS": {
+  "primary": "Polymers & resins",
+  "secondary": "Specialty / custom synthesis",
+  "basis": "T",
+  "note": "Specialty PVC 54%, custom-manufactured chemicals 20%, caustic soda 16%, chloromethanes"
+ },
+ "CAMLINFINE": {
+  "primary": "Food, nutrition & bio-ingredients",
+  "secondary": "Flavours & fragrances",
+  "basis": "T",
+  "note": "Specialty ingredients (food antioxidants) 52%, aroma 26%, performance chemicals 19%"
+ },
+ "524080": {
+  "primary": "Performance additives & industrial specialties",
+  "secondary": "",
+  "basis": "M",
+  "note": "PVC additives"
+ },
+ "514248": {
+  "primary": "Polymers & resins",
+  "secondary": "",
+  "basis": "M",
+  "note": "Phenolic resins & specialty chemicals for coal/coke"
+ },
+ "506858": {
+  "primary": "Polymers & resins",
+  "secondary": "",
+  "basis": "M",
+  "note": "Polymer alloys, blends & engineering-plastic compounds"
+ },
+ "FACT": {
+  "primary": "Fertilisers",
+  "secondary": "",
+  "basis": "M",
+  "note": "Fertilisers & ammonia (report year old)"
+ },
+ "512229": {
+  "primary": "Trading",
+  "secondary": "",
+  "basis": "T",
+  "note": "Wholesale of chemicals 100%"
+ },
+ "540066": {
+  "primary": "Polymers & resins",
+  "secondary": "Trading",
+  "basis": "M",
+  "note": "Polyurethane chemicals (manufacturing & trading)"
+ },
+ "507759": {
+  "primary": "Basic inorganics",
+  "secondary": "",
+  "basis": "M",
+  "note": "Precipitated calcium carbonate 94%"
+ },
+ "VIKASECO": {
+  "primary": "Performance additives & industrial specialties",
+  "secondary": "Polymers & resins",
+  "basis": "M",
+  "note": "ESBO plasticisers, tin stabilisers, polymer compounds"
+ },
+ "HPAL": {
+  "primary": "Adhesives & construction chemicals",
+  "secondary": "",
+  "basis": "M",
+  "note": "Adhesives & sealants (consumer & industrial)"
+ },
+ "506945": {
+  "primary": "Explosives",
+  "secondary": "",
+  "basis": "M",
+  "note": "Industrial explosives"
+ },
+ "DSFCL": {
+  "primary": "Organic intermediates",
+  "secondary": "Pharma intermediates & APIs",
+  "basis": "M",
+  "note": "Intermediates for pharma, agro, OBA, dyes, perfumery"
+ },
+ "539939": {
+  "primary": "Trading",
+  "secondary": "",
+  "basis": "M",
+  "note": "Chemical trading"
+ },
+ "539800": {
+  "primary": "Trading",
+  "secondary": "Textile & leather chemicals",
+  "basis": "M",
+  "note": "Trading of textile, leather & paper chemicals & dyes"
+ },
+ "514165": {
+  "primary": "Polymers & resins",
+  "secondary": "",
+  "basis": "M",
+  "note": "Acrylic fibre & yarn"
+ },
+ "ASTEC": {
+  "primary": "Agrochemicals",
+  "secondary": "",
+  "basis": "T",
+  "note": "Insecticides, fungicides & herbicides 78%, agro intermediates 22%"
+ },
+ "524434": {
+  "primary": "Surfactants & oleochemicals",
+  "secondary": "Trading",
+  "basis": "M",
+  "note": "Ethylene oxide-based ethoxylates; plastics & chemical trading"
+ },
+ "HPIL": {
+  "primary": "Dyes, pigments & intermediates",
+  "secondary": "Textile & leather chemicals",
+  "basis": "M",
+  "note": "Disperse & reactive dyes, auxiliaries, intermediates"
+ },
+ "500012": {
+  "primary": "Petrochemicals & solvents",
+  "secondary": "",
+  "basis": "M",
+  "note": "Oxo alcohols"
+ },
+ "544308": {
+  "primary": "Industrial gases",
+  "secondary": "",
+  "basis": "M",
+  "note": "Industrial & medical gases"
+ },
+ "SWANCORP": {
+  "primary": "Non-chemical / inactive",
+  "secondary": "",
+  "basis": "T",
+  "note": "Textile finishing 84%, construction 16%"
+ },
+ "524288": {
+  "primary": "Agrochemicals",
+  "secondary": "",
+  "basis": "M",
+  "note": "Technical pesticides & formulations"
+ },
+ "524156": {
+  "primary": "Non-chemical / inactive",
+  "secondary": "",
+  "basis": "M",
+  "note": "Chemical manufacturing not expected to resume"
+ },
+ "543207": {
+  "primary": "Non-chemical / inactive",
+  "secondary": "",
+  "basis": "M",
+  "note": "Agriculture activity"
+ },
+ "KIRIINDUS": {
+  "primary": "Dyes, pigments & intermediates",
+  "secondary": "Basic inorganics",
+  "basis": "T",
+  "note": "Dye intermediates 48%, dyes 33%, basic chemicals 19%"
+ },
+ "DIAMINESQ": {
+  "primary": "Organic intermediates",
+  "secondary": "",
+  "basis": "M",
+  "note": "Ethylene amines"
+ },
+ "UNIENTER": {
+  "primary": "Trading",
+  "secondary": "",
+  "basis": "T",
+  "note": "Agro commodity trading 100%"
+ },
+ "530757": {
+  "primary": "Non-chemical / inactive",
+  "secondary": "",
+  "basis": "M",
+  "note": "Fashion jewellery revenue this year"
+ },
+ "524808": {
+  "primary": "Agrochemicals",
+  "secondary": "",
+  "basis": "M",
+  "note": "Crop protection products"
+ },
+ "SADHNANIQ": {
+  "primary": "Organic intermediates",
+  "secondary": "Performance additives & industrial specialties",
+  "basis": "M",
+  "note": "Chemical intermediates, heavy organics, performance chemicals"
+ },
+ "524522": {
+  "primary": "Trading",
+  "secondary": "",
+  "basis": "M",
+  "note": "Wholesale trading of specialty chemicals; leasing"
+ },
+ "530825": {
+  "primary": "Organic intermediates",
+  "secondary": "Trading",
+  "basis": "M",
+  "note": "Organic chemicals & intermediates; trading"
+ },
+ "543798": {
+  "primary": "Trading",
+  "secondary": "",
+  "basis": "M",
+  "note": "Trading of pharma raw materials & chemicals"
+ },
+ "509449": {
+  "primary": "Industrial gases",
+  "secondary": "",
+  "basis": "M",
+  "note": "Industrial gases & equipment; wind power"
+ },
+ "GOCLCORP": {
+  "primary": "Non-chemical / inactive",
+  "secondary": "Explosives",
+  "basis": "T",
+  "note": "Property rental 50%, electronics 24%"
+ },
+ "524768": {
+  "primary": "Non-chemical / inactive",
+  "secondary": "",
+  "basis": "M",
+  "note": "Skincare product trading"
+ },
+ "500051": {
+  "primary": "Industrial gases",
+  "secondary": "",
+  "basis": "M",
+  "note": "Liquid & medical oxygen, nitrogen, argon"
+ },
+ "533315": {
+  "primary": "Specialty / custom synthesis",
+  "secondary": "Pharma intermediates & APIs",
+  "basis": "M",
+  "note": "Specialty chemicals & life-science building blocks"
+ },
+ "524514": {
+  "primary": "Non-chemical / inactive",
+  "secondary": "",
+  "basis": "M",
+  "note": "Operations stopped; plans to restart"
+ },
+ "TECILCHEM": {
+  "primary": "Non-chemical / inactive",
+  "secondary": "",
+  "basis": "M",
+  "note": "No manufacturing for several years"
+ },
+ "526532": {
+  "primary": "Non-chemical / inactive",
+  "secondary": "",
+  "basis": "M",
+  "note": "Principal business suspended; assets disposed"
+ },
+ "524210": {
+  "primary": "Trading",
+  "secondary": "",
+  "basis": "M",
+  "note": "Pharma, fertiliser & pesticide trading"
+ },
+ "544584": {
+  "primary": "Food, nutrition & bio-ingredients",
+  "secondary": "Basic inorganics",
+  "basis": "M",
+  "note": "Mineral additives for food, bakery, animal feed, plywood"
+ },
+ "544823": {
+  "primary": "Performance additives & industrial specialties",
+  "secondary": "",
+  "basis": "M",
+  "note": "Catalysts, adsorbents & ceramic balls"
+ },
+ "SEYAIND": {
+  "primary": "Non-chemical / inactive",
+  "secondary": "",
+  "basis": "M",
+  "note": "Manufacturing suspended; under insolvency (CIRP)"
+ },
+ "523351": {
+  "primary": "Non-chemical / inactive",
+  "secondary": "Polymers & resins",
+  "basis": "M",
+  "note": "Footwear soles, heels & moulds"
+ },
+ "506543": {
+  "primary": "Fertilisers",
+  "secondary": "",
+  "basis": "M",
+  "note": "Fertilisers (no manufacturing this year)"
+ },
+ "509597": {
+  "primary": "Trading",
+  "secondary": "",
+  "basis": "M",
+  "note": "Trading of industrial chemicals, investments & leasing (second pass, full report)"
+ },
+ "532425": {
+  "primary": "Unverified",
+  "secondary": "",
+  "basis": "U",
+  "note": "Full reports (FY26 & FY25) give no product detail"
+ },
+ "KRONOX": {
+  "primary": "Specialty / custom synthesis",
+  "secondary": "",
+  "basis": "P",
+  "note": "'High-purity specialty fine chemicals'; AR gives no product split"
+ },
+ "507486": {
+  "primary": "Unverified",
+  "secondary": "",
+  "basis": "U",
+  "note": "Full reports (FY26 & FY25) say only 'chemical manufacturing and job work'"
+ },
+ "NITTAGELA": {
+  "primary": "Food, nutrition & bio-ingredients",
+  "secondary": "",
+  "basis": "M",
+  "note": "Gelatine (expansion project); pharma & nutraceutical markets"
+ },
+ "AKSHARCHEM": {
+  "primary": "Carbon black & rubber chemicals",
+  "secondary": "Dyes, pigments & intermediates",
+  "basis": "P",
+  "note": "AR highlights precipitated silica for tyres; dye-intermediate share not stated"
+ },
+ "531862": {
+  "primary": "Fertilisers",
+  "secondary": "",
+  "basis": "M",
+  "note": "Single super phosphate (powder & granulated); fertiliser segment loss-making (second pass)"
+ },
+ "DEEPAKFERT": {
+  "primary": "Fertilisers",
+  "secondary": "Basic inorganics",
+  "basis": "P",
+  "note": "Value-added fertilisers and mining chemicals; AR digest gives no revenue split"
+ },
+ "544324": {
+  "primary": "Trading",
+  "secondary": "",
+  "basis": "M",
+  "note": "Trading & import of organic, inorganic, specialty & food chemicals"
+ },
+ "ULTRAMAR": {
+  "primary": "Dyes, pigments & intermediates",
+  "secondary": "Surfactants & oleochemicals",
+  "basis": "P",
+  "note": "Chemicals & allied products segment (plus IT services, wind); product split not in digest"
+ },
+ "ATUL": {
+  "primary": "Organic intermediates",
+  "secondary": "Agrochemicals",
+  "basis": "P",
+  "note": "Life-science chemicals 29% (crop protection, pharma, aromatics); rest is performance & other chemicals"
+ },
+ "DEEP": {
+  "primary": "Performance additives & industrial specialties",
+  "secondary": "Polymers & resins",
+  "basis": "P",
+  "note": "Raw materials for plastics incl. biodegradable grades"
+ },
+ "RAJPUTANA": {
+  "primary": "Non-chemical / inactive",
+  "secondary": "",
+  "basis": "M",
+  "note": "FY25 report: pre-owned luxury car trading (second pass)"
+ },
+ "BLACKROSE": {
+  "primary": "Trading",
+  "secondary": "Specialty / custom synthesis",
+  "basis": "P",
+  "note": "Value-added chemical distribution plus specialty chemical manufacturing"
+ },
+ "SRHHYPOLTD": {
+  "primary": "Basic inorganics",
+  "secondary": "",
+  "basis": "M",
+  "note": "Inorganic chemicals manufacturing 98%"
+ },
+ "544371": {
+  "primary": "Flavours & fragrances",
+  "secondary": "",
+  "basis": "M",
+  "note": "Diphenyl oxide (aromatic chemical)"
+ },
+ "IGCL": {
+  "primary": "Agrochemicals",
+  "secondary": "Fertilisers",
+  "basis": "M",
+  "note": "Crop protection formulations & technicals, plant nutrients, biologicals"
+ },
+ "530401": {
+  "primary": "Unverified",
+  "secondary": "",
+  "basis": "U",
+  "note": "Full reports (FY26 & FY25) give no product detail"
+ },
+ "ARCL": {
+  "primary": "Polymers & resins",
+  "secondary": "",
+  "basis": "M",
+  "note": "Formaldehyde, phenolic, amino & melamine resins, hardeners (second pass)"
+ },
+ "526269": {
+  "primary": "Food, nutrition & bio-ingredients",
+  "secondary": "",
+  "basis": "M",
+  "note": "Nutrition chemical products; MCT oil project"
+ },
+ "MOL": {
+  "primary": "Agrochemicals",
+  "secondary": "Dyes, pigments & intermediates",
+  "basis": "P",
+  "note": "Agrochemicals & crop nutrition (nano fertilisers); started as pigment maker; split not stated"
+ },
+ "INDOAMIN": {
+  "primary": "Organic intermediates",
+  "secondary": "Pharma intermediates & APIs",
+  "basis": "M",
+  "note": "Specialty, fine & perfumery chemicals and APIs for agro, pharma, polymers, inks (second pass)"
+ },
+ "CHEMFAB": {
+  "primary": "Basic inorganics",
+  "secondary": "Polymers & resins",
+  "basis": "M",
+  "note": "Chlor-alkali; OPVC pipes"
+ },
+ "506947": {
+  "primary": "Performance additives & industrial specialties",
+  "secondary": "",
+  "basis": "P",
+  "note": "Auto brake fluid"
+ },
+ "544327": {
+  "primary": "Organic intermediates",
+  "secondary": "Dyes, pigments & intermediates",
+  "basis": "M",
+  "note": "FY25 report: pyrazoles, pyrazolones, pigment & dye intermediates (second pass)"
+ },
+ "PLASTIBLEN": {
+  "primary": "Performance additives & industrial specialties",
+  "secondary": "Polymers & resins",
+  "basis": "M",
+  "note": "Masterbatches for plastics (second pass)"
+ },
+ "524534": {
+  "primary": "Agrochemicals",
+  "secondary": "",
+  "basis": "M",
+  "note": "Agrochemical formulations (second pass)"
+ },
+ "506528": {
+  "primary": "Explosives",
+  "secondary": "",
+  "basis": "M",
+  "note": "Cartridge & bulk emulsion explosives; perlite"
+ },
+ "524174": {
+  "primary": "Dyes, pigments & intermediates",
+  "secondary": "Organic intermediates",
+  "basis": "M",
+  "note": "Organic chemicals & pigments (CPC blue chain) (second pass)"
+ },
+ "531409": {
+  "primary": "Non-chemical / inactive",
+  "secondary": "",
+  "basis": "M",
+  "note": "Service sector; no manufacturing facility (second pass)"
+ },
+ "526711": {
+  "primary": "Non-chemical / inactive",
+  "secondary": "",
+  "basis": "M",
+  "note": "Sprayer pumps, seed-dressing drums, barrels"
+ },
+ "506605": {
+  "primary": "Performance additives & industrial specialties",
+  "secondary": "",
+  "basis": "M",
+  "note": "Specialty chemicals (filled wax for investment casting) & property"
+ },
+ "519097": {
+  "primary": "Surfactants & oleochemicals",
+  "secondary": "",
+  "basis": "M",
+  "note": "Stearic acid & oleochemicals from non-edible oils"
+ },
+ "PODDARMENT": {
+  "primary": "Performance additives & industrial specialties",
+  "secondary": "Dyes, pigments & intermediates",
+  "basis": "M",
+  "note": "Colour & additive masterbatches for fibres & plastics (second pass)"
+ },
+ "524440": {
+  "primary": "Trading",
+  "secondary": "Dyes, pigments & intermediates",
+  "basis": "M",
+  "note": "Dyes & chemicals trading, metals, fibreglass (multi-segment) (second pass)"
+ },
+ "531163": {
+  "primary": "Unverified",
+  "secondary": "",
+  "basis": "U",
+  "note": "Full reports list 'chemicals, dyes, pigments, pesticides, intermediates' with no main product"
+ },
+ "DICIND": {
+  "primary": "Paints, coatings & inks",
+  "secondary": "Adhesives & construction chemicals",
+  "basis": "M",
+  "note": "Printing inks (UV inks), packaging adhesives"
+ },
+ "POEL": {
+  "primary": "Basic inorganics",
+  "secondary": "Performance additives & industrial specialties",
+  "basis": "M",
+  "note": "Lead & zinc products, metallic oxides, plastic additives"
+ },
+ "514440": {
+  "primary": "Non-chemical / inactive",
+  "secondary": "Trading",
+  "basis": "M",
+  "note": "Agri & food products, spices trading (second pass)"
+ },
+ "526905": {
+  "primary": "Non-chemical / inactive",
+  "secondary": "",
+  "basis": "M",
+  "note": "Fabrics"
+ },
+ "526901": {
+  "primary": "Adhesives & construction chemicals",
+  "secondary": "",
+  "basis": "M",
+  "note": "BOPP self-adhesive tapes"
+ },
+ "524444": {
+  "primary": "Trading",
+  "secondary": "Polymers & resins",
+  "basis": "M",
+  "note": "Pharma chemical trading; plastic granule manufacturing (second pass)"
+ },
+ "526231": {
+  "primary": "Surfactants & oleochemicals",
+  "secondary": "Trading",
+  "basis": "M",
+  "note": "Surface-active agents; IOCL polymer consignment stockist (second pass)"
+ },
+ "524458": {
+  "primary": "Trading",
+  "secondary": "Non-chemical / inactive",
+  "basis": "M",
+  "note": "Closed manufacturing; trades paper, chemicals, poultry feed (second pass)"
+ },
+ "530421": {
+  "primary": "Non-chemical / inactive",
+  "secondary": "",
+  "basis": "M",
+  "note": "Flexible packaging"
+ },
+ "531157": {
+  "primary": "Paints, coatings & inks",
+  "secondary": "",
+  "basis": "M",
+  "note": "FY25 report: printing inks, coatings & auxiliaries (second pass)"
+ },
+ "524564": {
+  "primary": "Food, nutrition & bio-ingredients",
+  "secondary": "",
+  "basis": "M",
+  "note": "Starch & starch derivatives; business transfer agreement completed (second pass)"
+ },
+ "506520": {
+  "primary": "Trading",
+  "secondary": "",
+  "basis": "M",
+  "note": "Trading of industrial chemicals; caustic plant sold to Grasim (second pass)"
+ },
+ "526409": {
+  "primary": "Polymers & resins",
+  "secondary": "",
+  "basis": "M",
+  "note": "FY25 report: recycled plastic granules (second pass)"
+ },
+ "MYSORPETRO": {
+  "primary": "Trading",
+  "secondary": "Petrochemicals & solvents",
+  "basis": "M",
+  "note": "Trading of phthalic & maleic anhydride, petrochemicals (second pass)"
+ },
+ "507813": {
+  "primary": "Industrial gases",
+  "secondary": "",
+  "basis": "M",
+  "note": "Oxygen, nitrogen, nitrous oxide, medical oxygen, acetylene (second pass)"
+ },
+ "524038": {
+  "primary": "Non-chemical / inactive",
+  "secondary": "Trading",
+  "basis": "M",
+  "note": "No manufacturing since 2018; trading only (second pass)"
+ },
+ "530027": {
+  "primary": "Polymers & resins",
+  "secondary": "",
+  "basis": "M",
+  "note": "HDPE polymers"
+ },
+ "506640": {
+  "primary": "Non-chemical / inactive",
+  "secondary": "",
+  "basis": "M",
+  "note": "Biorefinery plans not commenced; earlier trading (second pass)"
+ },
+ "526335": {
+  "primary": "Dyes, pigments & intermediates",
+  "secondary": "",
+  "basis": "M",
+  "note": "CPC blue crude, alpha & beta blue, pigment green 7 (second pass)"
+ },
+ "531541": {
+  "primary": "Pharma intermediates & APIs",
+  "secondary": "",
+  "basis": "M",
+  "note": "Fermentation-based APIs (second pass)"
+ },
+ "531867": {
+  "primary": "Unverified",
+  "secondary": "",
+  "basis": "U",
+  "note": "Latest report (FY24) gives no product detail"
+ },
+ "SACHEEROME": {
+  "primary": "Flavours & fragrances",
+  "secondary": "",
+  "basis": "M",
+  "note": "Fragrances & flavours for personal, home & fabric care"
+ },
+ "SILKFLEX": {
+  "primary": "Adhesives & construction chemicals",
+  "secondary": "",
+  "basis": "M",
+  "note": "Silkbond 35 & Silkflex glue (adhesives)"
+ },
+ "BIOPOL": {
+  "primary": "Textile & leather chemicals",
+  "secondary": "Surfactants & oleochemicals",
+  "basis": "M",
+  "note": "Silicones (40 of 66 products), emulsifiers, biochemicals, polyelectrolytes for textiles & home care"
+ },
+ "IEML": {
+  "primary": "Surfactants & oleochemicals",
+  "secondary": "Textile & leather chemicals",
+  "basis": "M",
+  "note": "Specialty emulsifiers, esters, quats, imidazolines, wax emulsions"
+ },
+ "NEOCHEM": {
+  "primary": "Textile & leather chemicals",
+  "secondary": "Surfactants & oleochemicals",
+  "basis": "M",
+  "note": "Polymers, surfactants, silicones & esters formulations (350+)"
+ },
+ "KOTHARIPET": {
+  "primary": "Petrochemicals & solvents",
+  "secondary": "Performance additives & industrial specialties",
+  "basis": "M",
+  "note": "Polyisobutylene (PIB) for lubricant additives"
+ },
+ "SNEHAA": {
+  "primary": "Petrochemicals & solvents",
+  "secondary": "Trading",
+  "basis": "M",
+  "note": "Solvent distillation & recovery, job work, pharma chemical trading"
+ },
+ "KRISHANA": {
+  "primary": "Fertilisers",
+  "secondary": "Basic inorganics",
+  "basis": "M",
+  "note": "SSP, NPK/DAP fertilisers; sulphuric & phosphoric acid"
+ },
+ "MBAPL": {
+  "primary": "Fertilisers",
+  "secondary": "Basic inorganics",
+  "basis": "T",
+  "note": "FY25 product table: SSP 25%, NPK/DAP; sulphuric & phosphoric acid (second pass)"
+ },
+ "ARVEE": {
+  "primary": "Textile & leather chemicals",
+  "secondary": "Dyes, pigments & intermediates",
+  "basis": "P",
+  "note": "Textile chemicals segment; dye intermediates (second pass)"
+ },
+ "KSHITIJPOL": {
+  "primary": "Non-chemical / inactive",
+  "secondary": "",
+  "basis": "M",
+  "note": "Lamination equipment & stationery"
+ },
+ "BALAJIPHOS": {
+  "primary": "Fertilisers",
+  "secondary": "",
+  "basis": "M",
+  "note": "Fertiliser manufacturer (crop nutrition)"
+ },
+ "SIKKO": {
+  "primary": "Agrochemicals",
+  "secondary": "Fertilisers",
+  "basis": "M",
+  "note": "Organic pesticides & organic fertilisers"
+ },
+ "SPEB": {
+  "primary": "Adhesives & construction chemicals",
+  "secondary": "",
+  "basis": "M",
+  "note": "Flooring, carpet & wallpaper adhesives"
+ },
+ "DUCOL": {
+  "primary": "Adhesives & construction chemicals",
+  "secondary": "",
+  "basis": "P",
+  "note": "Waterproofing membranes (after Bitumag acquisition); chemicals split not stated"
+ },
+ "PARAGON": {
+  "primary": "Specialty / custom synthesis",
+  "secondary": "Organic intermediates",
+  "basis": "M",
+  "note": "Custom synthesis & chemical intermediates"
+ },
+ "RNPL": {
+  "primary": "Unverified",
+  "secondary": "",
+  "basis": "U",
+  "note": "Full reports (FY26 & FY25) give no product detail"
+ },
+ "VITAL": {
+  "primary": "Organic intermediates",
+  "secondary": "Basic inorganics",
+  "basis": "M",
+  "note": "Phosphorus derivatives: PCl3, POCl3, PCl5, P2O5, PPA"
+ },
+ "MAHICKRA": {
+  "primary": "Dyes, pigments & intermediates",
+  "secondary": "",
+  "basis": "M",
+  "note": "Reactive dyes & dyestuff"
+ },
+ "CLSL": {
+  "primary": "Agrochemicals",
+  "secondary": "",
+  "basis": "M",
+  "note": "Crop protection formulations"
+ },
+ "VSCL": {
+  "primary": "Pharma intermediates & APIs",
+  "secondary": "Specialty / custom synthesis",
+  "basis": "M",
+  "note": "APIs, pharma intermediates, specialty & personal-care ingredients"
+ },
+ "PROLIFE": {
+  "primary": "Dyes, pigments & intermediates",
+  "secondary": "Organic intermediates",
+  "basis": "M",
+  "note": "Intermediates for dyes, pigments, pharma & agro"
+ },
+ "ANYA": {
+  "primary": "Fertilisers",
+  "secondary": "Agrochemicals",
+  "basis": "M",
+  "note": "Fertilisers & agro-chemicals"
+ },
+ "SAROJA": {
+  "primary": "Pharma intermediates & APIs",
+  "secondary": "Organic intermediates",
+  "basis": "M",
+  "note": "Thionyl chloride, benzyl chloride, ethyl acetate, pharma APIs & intermediates (second pass)"
+ },
+ "DHANSA": {
+  "primary": "Agrochemicals",
+  "secondary": "",
+  "basis": "M",
+  "note": "2,4-D herbicide; home hygiene products (second pass)"
+ },
+ "HINDCON": {
+  "primary": "Adhesives & construction chemicals",
+  "secondary": "Basic inorganics",
+  "basis": "M",
+  "note": "Construction chemicals (120+ products), sodium silicate, cement additives"
+ },
+ "AMBANIORGO": {
+  "primary": "Polymers & resins",
+  "secondary": "Flavours & fragrances",
+  "basis": "M",
+  "note": "Acrylic emulsions (~2,000 t/month), salicylic acid & salicylates"
+ },
+ "ARUNAYA": {
+  "primary": "Dyes, pigments & intermediates",
+  "secondary": "Trading",
+  "basis": "M",
+  "note": "Acid, basic, reactive, solvent & direct dyes; dye trading"
+ },
+ "UNILEX": {
+  "primary": "Dyes, pigments & intermediates",
+  "secondary": "Trading",
+  "basis": "M",
+  "note": "Pigment Blue 15:3/15:4; chemical & food colour trading"
+ },
+ "ARISTO": {
+  "primary": "Agrochemicals",
+  "secondary": "",
+  "basis": "M",
+  "note": "Fungicides, herbicides, insecticides"
+ },
+ "IPHL": {
+  "primary": "Surfactants & oleochemicals",
+  "secondary": "",
+  "basis": "M",
+  "note": "Anionic surfactants"
+ },
+ "UCL": {
+  "primary": "Dyes, pigments & intermediates",
+  "secondary": "",
+  "basis": "M",
+  "note": "Dyes & intermediates"
+ },
+ "NEPTUNE": {
+  "primary": "Petrochemicals & solvents",
+  "secondary": "",
+  "basis": "M",
+  "note": "Bitumen, bitumen emulsion, PMB, CRMB"
+ },
+ "DHARIWAL": {
+  "primary": "Petrochemicals & solvents",
+  "secondary": "Trading",
+  "basis": "M",
+  "note": "Microcrystalline, paraffin, carnauba & PE waxes"
+ },
+ "RITEZONE": {
+  "primary": "Adhesives & construction chemicals",
+  "secondary": "",
+  "basis": "M",
+  "note": "Construction chemicals & concrete products"
+ },
+ "JOCIL": {
+  "primary": "Surfactants & oleochemicals",
+  "secondary": "",
+  "basis": "M",
+  "note": "Stearic & fatty acids, glycerine, soap noodles, soap"
+ },
+ "YCCL": {
+  "primary": "Dyes, pigments & intermediates",
+  "secondary": "",
+  "basis": "M",
+  "note": "Dyestuffs; FMCG products"
+ },
+ "AGASTYAEN": {
+  "primary": "Basic inorganics",
+  "secondary": "",
+  "basis": "M",
+  "note": "Cuprous chloride, cupric chloride, copper sulphate"
+ },
+ "NAGAFERT": {
+  "primary": "Fertilisers",
+  "secondary": "Non-chemical / inactive",
+  "basis": "T",
+  "note": "Urea 99.8% (FY25); productive assets sold by creditors, little production"
+ },
+ "BOHRAIND": {
+  "primary": "Fertilisers",
+  "secondary": "Agrochemicals",
+  "basis": "M",
+  "note": "SSP & GSSP fertilisers, agro & industrial chemicals"
+ },
+ "526739": {
+  "primary": "Food, nutrition & bio-ingredients",
+  "secondary": "",
+  "basis": "M",
+  "note": "Gelatine & ossein (OCR of scanned report)"
+ },
+ "AGROPHOS": {
+  "primary": "Fertilisers",
+  "secondary": "",
+  "basis": "M",
+  "note": "SSP, NPK, zinc sulphate, PROM, soil conditioner; DAP/urea trading (OCR of scanned report)"
+ }
+}
