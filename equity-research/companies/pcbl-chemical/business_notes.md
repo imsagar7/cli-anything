@@ -94,11 +94,11 @@ Notes:
   | FY23 | +33.1 | +30.8 | ≈107% | |
   | FY24 | −14.4 | −18.0 | | spread widened 29.3 → 32.8 |
 
-- **The spread depends on industry utilisation, not on IP.**
+- **The spread is cyclical, not IP-driven — but utilisation explains only part of it.** Over FY13–FY26 the correlation of PCBL's spread with its own utilisation is weak: 0.35 nominal, 0.28 in real terms (Excel model, Product History). The clearest link is the FY13–FY14 trough. Feedstock cycles, imports and specialty mix also move it.
   - It fell to about ₹10–12/kg in FY13–FY14, when PCBL ran at 61–63% and the Indian industry at 66% (AR FY13–FY14 MD&A), and when Chinese and Russian imports were heavy.
   - It widened in FY19–FY24 as utilisation and exports rose.
   - FY26 EBITDA per tonne fell from about ₹20,000 (FY24–FY25) to ₹13,800 (Q3 FY26) as new capacity (PCBL TN plus brownfield) diluted utilisation, export freight and war costs rose, and spot prices weakened (Q3/Q4 FY26 calls).
-- **Bottom line:** carbon black is a converter business with a cost-plus spread. Pricing power is modest. It shows up in qualified grades, specialty mix and service, not in IP.
+- **Bottom line:** carbon black is a converter business with a cost-plus spread. In real terms the spread has grown about 1% a year since FY07–FY11. Pricing power is modest. It shows up in qualified grades, specialty mix and service, not in IP.
 
 ## 5. Extrapolation to today (est.)
 - Using the stable 1.84 yield and FY26 standalone raw material of ₹79/kg:
