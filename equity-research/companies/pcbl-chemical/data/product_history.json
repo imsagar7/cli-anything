@@ -1,0 +1,29 @@
+{
+ "_note": "Carbon black, standalone unless basis=consol. Rs lakh for values, MT for volumes. Sources: AR quantitative info (FY07-FY11, Schedule 19 / notes 'Particulars of capacity, production and sales' and 'Raw materials consumed'); AR segment note for revenue FY12+; MD&A for volumes FY13+. Sales value FY07-FY11 is gross of excise; excise from P&L 'Less: Excise Duty'. FY16-FY18 Ind AS revenue includes excise until GST (Jul-2017).",
+ "rows": [
+  {"fy":"FY06","capacity":null,"production":220960,"sales_mt":222383,"cb_sales_gross":81725.09,"excise":null,"cbfs_mt":371179,"cbfs_val":45919.71,"src":"AR FY07 p.28-30 (prior-year column)"},
+  {"fy":"FY07","capacity":270000,"production":244900,"sales_mt":246508,"cb_sales_gross":111276.24,"excise":12469.05,"cbfs_mt":406803,"cbfs_val":60531.26,"cbfs_imp_mt":31501,"cbfs_imp_val":4969.36,"tar_mt":10323,"tar_val":1655.35,"power_gen_mu":93.81,"power_sold_mu":54.76,"power_rev":1054.62,"src":"AR FY07 p.28-30"},
+  {"fy":"FY08","capacity":270000,"production":250484,"sales_mt":249476,"cb_sales_gross":114983.75,"excise":13159.12,"cbfs_mt":427380,"cbfs_val":60603.32,"cbfs_imp_mt":10859,"cbfs_imp_val":1825.67,"tar_mt":10517,"tar_val":1583.99,"power_gen_mu":91.25,"power_sold_mu":60.25,"power_rev":1493.53,"src":"AR FY08 p.29"},
+  {"fy":"FY09","capacity":270000,"production":212150,"sales_mt":210553,"cb_sales_gross":127208.19,"excise":12431.13,"cbfs_mt":357039,"cbfs_val":87179.23,"cbfs_imp_mt":11764,"cbfs_imp_val":3162.31,"tar_mt":14467,"tar_val":3676.38,"power_gen_mu":86.54,"power_sold_mu":59.16,"power_rev":1550.79,"src":"AR FY09 p.30-31; FY10 AR restates FY09 CB sales to 118,482.23"},
+  {"fy":"FY10","capacity":360000,"production":258374,"sales_mt":255777,"cb_sales_gross":128985.57,"excise":11180.51,"cbfs_mt":465599,"cbfs_val":86487.88,"tar_mt":9396,"tar_val":1796.50,"power_gen_mu":240.48,"power_sold_mu":158.80,"power_rev":5452.34,"src":"AR FY10 p.30-31"},
+  {"fy":"FY11","capacity":360000,"production":305950,"sales_mt":308605,"cb_sales_gross":180280.31,"excise":18869.60,"cbfs_mt":549521,"cbfs_val":119477.74,"tar_mt":16602,"tar_val":3953.40,"power_gen_mu":339.06,"power_sold_mu":229.60,"power_rev":7603.64,"fob_exports":32455.71,"src":"AR FY11 p.30-31"},
+  {"fy":"FY12","capacity":471000,"production":null,"sales_mt":null,"cb_net_rev":209696.62,"rm_consumed":170180.33,"cbfs_val":160277.92,"power_rev":8368.71,"exports":64298.95,"src":"AR FY12 p.33-34 (segment, RM note); volume not disclosed"},
+  {"fy":"FY13","capacity":472000,"production":296555,"sales_mt":null,"cb_net_rev":219633.28,"rm_consumed":188963.28,"power_rev":8858.08,"exports":58527.72,"src":"AR FY13 p.38; production from AR FY14 MD&A"},
+  {"fy":"FY14","capacity":472000,"production":288676,"sales_mt":null,"cb_net_rev":221223.38,"rm_consumed":185605.32,"power_rev":6522.70,"exports":64353.26,"src":"AR FY14 p.46; MD&A"},
+  {"fy":"FY15","capacity":472000,"production":311823,"sales_mt":313562,"cb_net_rev":240106.33,"rm_consumed":186441.05,"power_rev":6912.90,"exports":62094.33,"src":"AR FY15 p.60; volumes AR FY19 five-year table"},
+  {"fy":"FY16","capacity":472000,"production":332038,"sales_mt":335146,"cb_net_rev":181840.16,"rm_consumed":129145.86,"power_rev":7631.71,"exports":43674.56,"src":"AR FY16 p.59; AR FY19"},
+  {"fy":"FY17","capacity":472000,"production":383316,"sales_mt":387406,"cb_rev_incl_excise":204617.98,"excise":20431.75,"rm_consumed":123700,"power_rev":8508.88,"util_reported":0.93,"src":"AR FY17 segment note; excise P&L; RM = Screener material cost"},
+  {"fy":"FY18","capacity":515000,"production":null,"sales_mt":401781,"cb_rev_incl_excise":252672.47,"excise":5333.31,"rm_consumed":167000,"power_rev":8454.65,"src":"AR FY18/FY19 segment; RM Screener"},
+  {"fy":"FY19","capacity":571000,"sales_mt":403423,"cb_net_rev":343109.99,"rm_consumed":229700,"power_rev":9745.69,"src":"AR FY19 segment; RM Screener"},
+  {"fy":"FY20","capacity":571000,"sales_mt":406791,"cb_net_rev":315706.10,"rm_consumed":219000,"power_rev":8647.65,"src":"AR FY20; RM Screener"},
+  {"fy":"FY21","capacity":603000,"sales_mt":389261,"cb_net_rev":259227,"rm_consumed":160900,"power_rev":6725,"src":"AR FY21 (Rs Cr x100); RM Screener"},
+  {"fy":"FY22","capacity":603000,"production":456484,"sales_mt":455389,"cb_net_rev":435342,"rm_consumed":313400,"power_rev":9300,"src":"AR FY22; RM Screener"},
+  {"fy":"FY23","capacity":666000,"production":447003,"sales_mt":445184,"cb_net_rev":573158,"rm_consumed":444700,"power_rev":14231,"src":"AR FY23; RM Screener"},
+  {"fy":"FY24","basis":"standalone","capacity":623000,"production":484035,"sales_mt":482020,"cb_net_rev":551116,"rm_consumed":394500,"power_rev":16316,"src":"AR FY24 standalone segment & MD&A; capacity excl. PCBL TN 147k; RM Screener"},
+  {"fy":"FY24c","basis":"consol","capacity":770000,"sales_mt":531849,"cb_net_rev":601283,"power_rev":16787,"src":"AR FY25 consol segment prior-year; AR FY25 volume table"},
+  {"fy":"FY25c","basis":"consol","capacity":790000,"sales_mt":596262,"cb_net_rev":680234,"power_rev":18210,"src":"AR FY25 consol segment"},
+  {"fy":"FY26c","basis":"consol","capacity":880000,"sales_mt":618956,"cb_net_rev":651166,"power_rev":21616,"src":"AR FY26 consol segment"},
+  {"fy":"FY25","basis":"standalone","sales_mt":492674,"rm_consumed":409300,"src":"consol 596,262 less PCBL TN 103,588; RM Screener"},
+  {"fy":"FY26","basis":"standalone","sales_mt":496887,"rm_consumed":393400,"src":"consol 618,956 less PCBL TN 122,069; RM Screener"}
+ ]
+}
