@@ -1,16 +1,23 @@
 # Prompt for a new company study
 
 Paste this into a new Claude Code session on this repository (same environment),
-after filling in the first three lines.
+after filling in the first three lines. The new session will ask to add the company's
+website to the environment's network settings; approve it so it can download documents.
+
+The toolkit currently lives on branch `claude/fervent-babbage-gstnu7`, so the prompt starts
+by fetching it. Once that branch is merged into `main`, the fetch line can be dropped.
 
 ```text
 Company: <COMPANY NAME>
 Exchange code: <BSE code and/or NSE symbol>
 Company website: <URL>
 
+First run: git fetch origin claude/fervent-babbage-gstnu7 && git checkout origin/claude/fervent-babbage-gstnu7 -- equity-research
+(the toolkit lives on that branch).
+
 I want a deep investment due-diligence study of this company. Stakes are high, so be thorough and cite the filing behind every important number. This session is for this company only. Work in phases and check in with me after each one.
 
-Reuse the toolkit in equity-research/ (read equity-research/README.md first). Use tools/ for crawling, downloading, OCR and Screener data, and use equity-research/companies/vikram-thermo/build_model.py as the template for the Excel model (same sheets, colours and formula conventions). Put this company's files in equity-research/companies/<company-slug>/. Keep downloaded documents in the session scratchpad, not in the repository.
+Reuse the toolkit in equity-research/ (read equity-research/README.md first). Use tools/ for crawling, downloading, OCR and Screener data, and use equity-research/companies/vikram-thermo/build_model.py as the template for the Excel model (same sheets, colours and formula conventions). Put this company's files in equity-research/companies/<company-slug>/. Keep downloaded documents in the session scratchpad, not in the repository. Annual reports can also be fetched from BSE/NSE as in equity-research/sectors/chemicals/scripts/bse_products.py and nse_products.py.
 
 Phase 1 – Collect everything
 - Crawl the company website and download every document (annual reports going back as far as available, quarterly results, shareholding patterns, board-meeting outcomes, AGM notices and voting results/scrutinizer reports, MGT-7 annual returns, related-party disclosures, policies, any scheme/merger/demerger papers, valuation reports, NCLT orders, credit ratings, investor presentations, concall transcripts).
@@ -32,7 +39,7 @@ Phase 3 – The business (read the annual reports fully)
 - Substitute products and technologies that could hurt the business, and its moat.
 
 Phase 4 – Competitors and peers
-- Listed Indian peers: compare gross margin, EBITDA margin, net margin, ROCE, ROE, receivable days, P/E, market cap/EBITDA, and margin trend.
+- Listed Indian peers: compare gross margin, EBITDA margin, net margin, ROCE, ROE, receivable days, P/E, market cap/EBITDA, and margin trend. Use equity-research/sectors/chemicals/ for product categories and sales-growth stability of chemical peers.
 - Unlisted Indian competitors and global leaders by product line (with sources; mark what is verified vs directory-listing only).
 
 Phase 5 – Excel decision model (formula-driven, editable; I will give feedback and you update it)
